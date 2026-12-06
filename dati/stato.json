@@ -53,5 +53,12 @@
   "2023",
   "2024",
   "2025"
- ]
+ ],
+ "perimetri": {
+  "semestre": "20261",
+  "completi": true,
+  "fonte": "fornitura ufficiale"
+ },
+ "aggiornato": "2026-12-06 17:41",
+ "ultimo_semestre_pubblicato": "20261"
 }
