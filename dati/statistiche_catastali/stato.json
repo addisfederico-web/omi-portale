@@ -1,0 +1,122 @@
+{
+ "2006": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabellestat-catastali2006.zip",
+  "sha256": "631cdff55b416eb5a3a23545623ff647c6f155e51f36abc9064f42d3fe74063b",
+  "csv": 96,
+  "aggiornato": "2026-12-06"
+ },
+ "2007": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabellestat_catastali2007.zip",
+  "sha256": "5c99bded79fcb4a9b3e2cc2a210979d7bda7248b115699f268111ac9656fe90f",
+  "csv": 96,
+  "aggiornato": "2026-12-06"
+ },
+ "2008": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle2008_3.zip",
+  "sha256": "f915e152dd138be1ab5744fd646c7d119049802661be862fca52d5e00bd403d7",
+  "csv": 96,
+  "aggiornato": "2026-12-06"
+ },
+ "2009": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle_Statistiche_Catastali_2009_21032011.zip",
+  "sha256": "79ce4c4de33658bcb708722361f9c5179e442a21b13625dfb1dc89907508b680",
+  "csv": 102,
+  "aggiornato": "2026-12-06"
+ },
+ "2010": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle_statistiche_catastali_2010.zip",
+  "sha256": "45a820c6c78505c7b40cb52b90ff342bf4ade4d97580d9d4013acd4f69414ce1",
+  "csv": 102,
+  "aggiornato": "2026-12-06"
+ },
+ "2011": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle_2011.zip",
+  "sha256": "5c5c1055c6a072ffabafda6873eebf4fd84dbc05f8495f0a5079b35948f52217",
+  "csv": 109,
+  "aggiornato": "2026-12-06"
+ },
+ "2012": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle_Statistiche_Catastali_2012.zip",
+  "sha256": "8ff05083731661b52e5c56d3507904b494191b03119281e10a0d07d162e14074",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2013": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle_2013.zip",
+  "sha256": "1b17178c2c7d31b5d919e4df995bdcd70385d8e9d838ecfaf3833b3b825a7759",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2014": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/archivio/Tabelle 2014.zip",
+  "sha256": "c14930227762b8fab097e61d841bcfac1886b17b4b98ad2d896c8a588b114012",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2015": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/Tabelle 2015.zip",
+  "sha256": "e000bfb9e8bf8f7ce49b9ab1b9ca2f61555780132eda920af8c6810b59b9af9b",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2016": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/Tabelle 2016.zip",
+  "sha256": "1142034eb2a96099fa144ea023b973315324fbe8132199a90a8994b5fc8d0257",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2017": {
+  "url": "http://wwwt.agenziaentrate.gov.it/mt/osservatorio/Tabelle statistiche/Tabelle_2017.zip",
+  "sha256": "a7da1ca3c8f1d941cc6722a90937ca2e4c86ba41948adf75e1e94961baf904d9",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2018": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263802/Tabelle_2018.zip/a80a3b40-00af-f4be-e5c9-e700f0dbed31",
+  "sha256": "80ea22fb041ddd174d90267277bbb86f5fb8f62042c151eb48500ab9dd9946c9",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2019": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263802/Tabelle_2019.zip/39cb1d28-0d27-d638-1300-c87635e4d22b",
+  "sha256": "196aa0c0eaceeb2545c469edec22eb1d3ef0f699119ab8c4214a07f37a233a1a",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2020": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263802/Tabelle_2020+%281%29.zip/f78fcd2a-86d8-83e2-8d54-264fade39ab9",
+  "sha256": "9bb4c50c191ccf39ac360590eb68a600aa360c8fe67a990179cb81f7241d2dcb",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2021": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263831/Tabelle2021_22072022.zip/4e941e87-a551-ae91-ac93-09999d6ce1f0",
+  "sha256": "25af5dd2cb531e249e61c05fae1f331047bf6ae399e09e734372d482fa07f2bb",
+  "csv": 106,
+  "aggiornato": "2026-12-06"
+ },
+ "2022": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263802/Tabelle2022_20230720.zip/62d85452-41f6-edff-004c-3f0eaf769372",
+  "sha256": "e89299b8fea934a18fe23642a354f983b214a56301bdff05af77df3a8ebf200d",
+  "csv": 94,
+  "aggiornato": "2026-12-06"
+ },
+ "2023": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/20143/263802/Tabelle_2023.zip/d527b9e8-d4b9-457c-d69e-345b328d4d0f",
+  "sha256": "0b1e43668cd7f23cd0b710b2842e2b4e47e55350af7fd7f61c5c3fdd736a83d2",
+  "csv": 94,
+  "aggiornato": "2026-12-06"
+ },
+ "2024": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/tabelle2024",
+  "sha256": "addf156210e8e9790978ef9b0dbab87c2174ea33976c01f64da03911ab444d4b",
+  "csv": 94,
+  "aggiornato": "2026-12-06"
+ },
+ "2025": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/tabelle2025",
+  "sha256": "f10f9a14688bbab1ce9824bd3be04188031d4bf18309f4b9b4a94f7d047fe187",
+  "csv": 0,
+  "aggiornato": "2026-12-06"
+ }
+}
