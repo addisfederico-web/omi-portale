@@ -38,3 +38,11 @@ Calcolati a ogni aggiornamento da `indicatori_omi.py` a partire dalle quotazioni
 | `dati/indicatori/rendimenti_comuni.csv` | Per semestre e comune (abitazioni in stato normale): mediana, minimo e massimo tra le zone di prezzo e rendimento, canone mediano, numero di zone |
 
 Il rendimento è lordo: non considera imposte, spese condominiali, manutenzione e periodi sfitti. Usa i valori centrali degli intervalli OMI.
+
+## Statistiche catastali
+
+| File | Contenuto |
+|---|---|
+| `dati/statistiche_catastali/<anno>/*.csv` | Tabelle delle Statistiche catastali (Agenzia delle Entrate - OMI): stock di immobili per categoria catastale (abitazioni, box, negozi, uffici...), numero, consistenza, superficie e rendita, per provincia e regione. Un foglio Excel = un CSV. Dal 2006 |
+
+Aggiornamento mensile (workflow `statistiche_catastali.yml`): ogni nuova edizione annuale viene scaricata e convertita.
