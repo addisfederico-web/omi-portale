@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import csv
 import gzip
+import io
 from collections import defaultdict
 from pathlib import Path
 from statistics import median
@@ -52,7 +53,9 @@ def main() -> int:
     precedenti: dict[str, dict] = {}  # semestre -> {(zona, tipologia, stato): (prezzo, canone)}
     istat_da_catastale: dict[str, str] = {}
     n_zone = 0
-    fz = gzip.open(OUT / "rendimenti_zone.csv.gz", "wt", newline="", encoding="utf-8")
+    # gzip con data fissa: se i dati non cambiano il file resta identico e non genera commit
+    fz_raw = (OUT / "rendimenti_zone.csv.gz").open("wb")
+    fz = io.TextIOWrapper(gzip.GzipFile(fileobj=fz_raw, mode="wb", mtime=0, filename=""), newline="", encoding="utf-8")
     fc = (OUT / "rendimenti_comuni.csv").open("w", newline="", encoding="utf-8")
     wz, wc = csv.writer(fz), csv.writer(fc)
     wz.writerow(colonne)
@@ -99,6 +102,7 @@ def main() -> int:
         precedenti.pop(str(int(sem) - 20), None)
         precedenti.pop(str(int(sem) - 19), None)
     fz.close()
+    fz_raw.close()
     fc.close()
     print(f"indicatori: {n_zone} righe zona")
     return 0
