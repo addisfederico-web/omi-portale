@@ -1,10 +1,12 @@
 name: Aggiorna quotazioni OMI
 
-# Ogni 6 ore. Finché lo storico non è completo lavora a blocchi di ~5 ore e mezza e riprende da dove si era fermato;
-# poi controlla soltanto se l'Agenzia ha pubblicato un semestre nuovo (marzo e ottobre) e in quel caso lo raccoglie.
+# Le quotazioni escono due volte l'anno: marzo/aprile (secondo semestre dell'anno precedente) e
+# settembre/ottobre (primo semestre dell'anno in corso). In quei mesi controlla ogni giorno se l'Agenzia ha
+# pubblicato un semestre nuovo; negli altri mesi una volta a settimana, per sicurezza.
 on:
   schedule:
-    - cron: "41 */6 * * *"
+    - cron: "41 5 * 3,4,9,10 *"
+    - cron: "41 5 * 1,2,5,6,7,8,11,12 1"
   workflow_dispatch:
 
 permissions:

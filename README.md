@@ -23,7 +23,7 @@ Valori di compravendita in €/m², di locazione in €/m² al mese. Superficie:
 ## Aggiornamento
 
 - **Storico e forniture**: `python importa_forniture.py CARTELLA` converte gli zip delle forniture OMI (quotazioni, zone) e NTN scaricati dall'area riservata dell'Agenzia. Gli zip non vanno caricati nel repository.
-- **Semestri nuovi**: il workflow gira ogni 6 ore e controlla se l'Agenzia ha pubblicato un semestre più recente dell'ultimo presente (entro marzo ed entro ottobre). In quel caso lo raccoglie dal servizio pubblico di consultazione, a ritmo prudente (2 richieste in parallelo, 0,7 s di pausa), a blocchi che riprendono da dove si erano fermati. Se poi si importa la fornitura ufficiale dello stesso semestre, il file viene sostituito (contiene anche stato prevalente e microzona).
+Il workflow `omi.yml` controlla ogni giorno a marzo, aprile, settembre e ottobre (i mesi in cui l'Agenzia pubblica i semestri) e una volta a settimana negli altri mesi.
 - I perimetri del semestre della fornitura (`dati/perimetri/fornitura.json`) non vengono richiesti al servizio.
 
 Fonte: Agenzia delle Entrate - OMI, licenza CC-BY 4.0. Le quotazioni OMI sono indicazioni di larga massima e non sostituiscono una stima puntuale.
