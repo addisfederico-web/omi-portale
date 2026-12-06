@@ -1,0 +1,1855 @@
+Area;Regione;Provincia;Cap;Categoria;UIU con rend;Totale_Rendita;UIU senza rend
+Isole;Sicilia;AG;NonCap;E01;55;204080,180;0
+Isole;Sicilia;AG;cap;E01;6;108056,000;0
+Isole;Sicilia;AG;NonCap;E02;1;2376,000;0
+Isole;Sicilia;AG;cap;E02;0;0,000;0
+Isole;Sicilia;AG;NonCap;E03;271;860087,880;1
+Isole;Sicilia;AG;cap;E03;48;128850,550;0
+Isole;Sicilia;AG;NonCap;E04;2;5684,310;0
+Isole;Sicilia;AG;cap;E04;2;16830,600;0
+Isole;Sicilia;AG;NonCap;E05;1;4242,000;0
+Isole;Sicilia;AG;cap;E05;0;0,000;0
+Isole;Sicilia;AG;NonCap;E06;32;19788,520;0
+Isole;Sicilia;AG;cap;E06;0;0,000;0
+Isole;Sicilia;AG;NonCap;E07;84;535179,520;345
+Isole;Sicilia;AG;cap;E07;15;141454,510;41
+Isole;Sicilia;AG;NonCap;E08;10;16107,080;40
+Isole;Sicilia;AG;cap;E08;4;13860,000;2
+Isole;Sicilia;AG;NonCap;E09;246;774541,340;0
+Isole;Sicilia;AG;cap;E09;20;22991,160;0
+Nord Ovest;Piemonte;AL;NonCap;E01;104;638745,820;0
+Nord Ovest;Piemonte;AL;cap;E01;24;663316,570;0
+Nord Ovest;Piemonte;AL;NonCap;E02;3;21360,000;0
+Nord Ovest;Piemonte;AL;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;AL;NonCap;E03;590;1590846,090;0
+Nord Ovest;Piemonte;AL;cap;E03;76;340189,060;0
+Nord Ovest;Piemonte;AL;NonCap;E04;9;46821,110;0
+Nord Ovest;Piemonte;AL;cap;E04;0;0,000;0
+Nord Ovest;Piemonte;AL;NonCap;E05;5;1759,950;1
+Nord Ovest;Piemonte;AL;cap;E05;1;18450,000;1
+Nord Ovest;Piemonte;AL;NonCap;E06;7;44581,500;0
+Nord Ovest;Piemonte;AL;cap;E06;0;0,000;0
+Nord Ovest;Piemonte;AL;NonCap;E07;50;257706,540;1479
+Nord Ovest;Piemonte;AL;cap;E07;6;33199,390;87
+Nord Ovest;Piemonte;AL;NonCap;E08;7;18803,210;1
+Nord Ovest;Piemonte;AL;cap;E08;0;0,000;0
+Nord Ovest;Piemonte;AL;NonCap;E09;486;1396809,040;2
+Nord Ovest;Piemonte;AL;cap;E09;80;1005512,000;1
+Centro;Marche;AN;NonCap;E01;61;789435,470;0
+Centro;Marche;AN;cap;E01;64;731090,730;0
+Centro;Marche;AN;NonCap;E02;0;0,000;0
+Centro;Marche;AN;cap;E02;0;0,000;0
+Centro;Marche;AN;NonCap;E03;380;1139649,590;0
+Centro;Marche;AN;cap;E03;118;405730,710;0
+Centro;Marche;AN;NonCap;E04;12;26751,890;0
+Centro;Marche;AN;cap;E04;5;25642,840;0
+Centro;Marche;AN;NonCap;E05;5;12191,980;0
+Centro;Marche;AN;cap;E05;8;403,330;0
+Centro;Marche;AN;NonCap;E06;36;15510,300;0
+Centro;Marche;AN;cap;E06;6;7086,590;0
+Centro;Marche;AN;NonCap;E07;108;229664,110;561
+Centro;Marche;AN;cap;E07;22;47152,140;51
+Centro;Marche;AN;NonCap;E08;1;38,730;28
+Centro;Marche;AN;cap;E08;5;3527,390;5
+Centro;Marche;AN;NonCap;E09;600;1261527,970;1
+Centro;Marche;AN;cap;E09;95;183411,020;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E01;102;1034363,360;0
+Nord Ovest;Valle d'Aosta;AO;cap;E01;4;66943,500;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E02;0;0,000;0
+Nord Ovest;Valle d'Aosta;AO;cap;E02;0;0,000;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E03;265;1764216,480;0
+Nord Ovest;Valle d'Aosta;AO;cap;E03;35;70794,740;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E04;0;0,000;0
+Nord Ovest;Valle d'Aosta;AO;cap;E04;2;91307,920;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E05;2;13883,950;0
+Nord Ovest;Valle d'Aosta;AO;cap;E05;1;1,000;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E06;0;0,000;0
+Nord Ovest;Valle d'Aosta;AO;cap;E06;0;0,000;0
+Nord Ovest;Valle d'Aosta;AO;NonCap;E07;33;70416,110;598
+Nord Ovest;Valle d'Aosta;AO;cap;E07;6;77057,380;18
+Nord Ovest;Valle d'Aosta;AO;NonCap;E08;20;26500,380;69
+Nord Ovest;Valle d'Aosta;AO;cap;E08;3;40988,400;3
+Nord Ovest;Valle d'Aosta;AO;NonCap;E09;264;499891,390;0
+Nord Ovest;Valle d'Aosta;AO;cap;E09;19;106862,580;0
+Centro;Marche;AP;NonCap;E01;56;150259,140;0
+Centro;Marche;AP;cap;E01;7;20797,380;0
+Centro;Marche;AP;NonCap;E02;0;0,000;0
+Centro;Marche;AP;cap;E02;0;0,000;0
+Centro;Marche;AP;NonCap;E03;842;1087837,640;0
+Centro;Marche;AP;cap;E03;122;139753,460;0
+Centro;Marche;AP;NonCap;E04;11;5028,560;0
+Centro;Marche;AP;cap;E04;0;0,000;0
+Centro;Marche;AP;NonCap;E05;3;680,920;0
+Centro;Marche;AP;cap;E05;0;0,000;0
+Centro;Marche;AP;NonCap;E06;44;25820,970;0
+Centro;Marche;AP;cap;E06;1;426,000;0
+Centro;Marche;AP;NonCap;E07;143;414624,610;600
+Centro;Marche;AP;cap;E07;22;51507,200;78
+Centro;Marche;AP;NonCap;E08;3;7314,800;1
+Centro;Marche;AP;cap;E08;0;0,000;0
+Centro;Marche;AP;NonCap;E09;418;482680,470;0
+Centro;Marche;AP;cap;E09;31;120359,110;0
+Sud;Abruzzo;AQ;NonCap;E01;96;453807,530;0
+Sud;Abruzzo;AQ;cap;E01;5;89598,690;0
+Sud;Abruzzo;AQ;NonCap;E02;0;0,000;0
+Sud;Abruzzo;AQ;cap;E02;0;0,000;0
+Sud;Abruzzo;AQ;NonCap;E03;219;519441,510;0
+Sud;Abruzzo;AQ;cap;E03;41;104557,610;0
+Sud;Abruzzo;AQ;NonCap;E04;1;803,250;0
+Sud;Abruzzo;AQ;cap;E04;0;0,000;0
+Sud;Abruzzo;AQ;NonCap;E05;1;1551,000;0
+Sud;Abruzzo;AQ;cap;E05;0;0,000;0
+Sud;Abruzzo;AQ;NonCap;E06;13;2786,020;0
+Sud;Abruzzo;AQ;cap;E06;3;1638,000;0
+Sud;Abruzzo;AQ;NonCap;E07;95;330588,560;662
+Sud;Abruzzo;AQ;cap;E07;30;216126,960;123
+Sud;Abruzzo;AQ;NonCap;E08;2;3600,010;7
+Sud;Abruzzo;AQ;cap;E08;1;6048,000;2
+Sud;Abruzzo;AQ;NonCap;E09;348;517818,110;3
+Sud;Abruzzo;AQ;cap;E09;74;33934,370;0
+Centro;Toscana;AR;NonCap;E01;51;428886,900;0
+Centro;Toscana;AR;cap;E01;31;315958,690;0
+Centro;Toscana;AR;NonCap;E02;0;0,000;0
+Centro;Toscana;AR;cap;E02;0;0,000;0
+Centro;Toscana;AR;NonCap;E03;225;646762,800;0
+Centro;Toscana;AR;cap;E03;77;361544,680;0
+Centro;Toscana;AR;NonCap;E04;6;16119,200;0
+Centro;Toscana;AR;cap;E04;0;0,000;0
+Centro;Toscana;AR;NonCap;E05;0;0,000;0
+Centro;Toscana;AR;cap;E05;0;0,000;0
+Centro;Toscana;AR;NonCap;E06;14;14097,610;0
+Centro;Toscana;AR;cap;E06;1;4320,000;0
+Centro;Toscana;AR;NonCap;E07;191;832131,490;683
+Centro;Toscana;AR;cap;E07;26;197712,520;133
+Centro;Toscana;AR;NonCap;E08;9;7841,000;17
+Centro;Toscana;AR;cap;E08;10;2263,700;1
+Centro;Toscana;AR;NonCap;E09;327;927214,420;0
+Centro;Toscana;AR;cap;E09;72;324780,220;0
+Nord Ovest;Piemonte;AT;NonCap;E01;38;128708,860;0
+Nord Ovest;Piemonte;AT;cap;E01;27;155454,090;0
+Nord Ovest;Piemonte;AT;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;AT;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;AT;NonCap;E03;267;345203,710;0
+Nord Ovest;Piemonte;AT;cap;E03;88;370801,090;0
+Nord Ovest;Piemonte;AT;NonCap;E04;3;2115,460;0
+Nord Ovest;Piemonte;AT;cap;E04;1;12967,000;0
+Nord Ovest;Piemonte;AT;NonCap;E05;3;1563,000;0
+Nord Ovest;Piemonte;AT;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;AT;NonCap;E06;9;410,000;0
+Nord Ovest;Piemonte;AT;cap;E06;2;122,000;0
+Nord Ovest;Piemonte;AT;NonCap;E07;54;80639,880;762
+Nord Ovest;Piemonte;AT;cap;E07;8;24815,000;74
+Nord Ovest;Piemonte;AT;NonCap;E08;13;2352,120;40
+Nord Ovest;Piemonte;AT;cap;E08;14;2363,820;3
+Nord Ovest;Piemonte;AT;NonCap;E09;230;405296,950;0
+Nord Ovest;Piemonte;AT;cap;E09;30;193607,680;0
+Sud;Campania;AV;NonCap;E01;75;414566,720;0
+Sud;Campania;AV;cap;E01;18;300540,310;0
+Sud;Campania;AV;NonCap;E02;1;92,960;0
+Sud;Campania;AV;cap;E02;0;0,000;0
+Sud;Campania;AV;NonCap;E03;311;1640127,770;0
+Sud;Campania;AV;cap;E03;35;197389,830;0
+Sud;Campania;AV;NonCap;E04;5;4748,060;0
+Sud;Campania;AV;cap;E04;0;0,000;0
+Sud;Campania;AV;NonCap;E05;5;4110,890;0
+Sud;Campania;AV;cap;E05;0;0,000;0
+Sud;Campania;AV;NonCap;E06;3;652,420;0
+Sud;Campania;AV;cap;E06;0;0,000;0
+Sud;Campania;AV;NonCap;E07;195;2690633,290;690
+Sud;Campania;AV;cap;E07;9;60941,600;37
+Sud;Campania;AV;NonCap;E08;10;48293,720;55
+Sud;Campania;AV;cap;E08;0;0,000;0
+Sud;Campania;AV;NonCap;E09;235;1572321,690;2
+Sud;Campania;AV;cap;E09;16;426866,870;0
+Sud;Puglia;BA;NonCap;E01;133;953075,940;0
+Sud;Puglia;BA;cap;E01;72;4990117,080;0
+Sud;Puglia;BA;NonCap;E02;2;4276,000;0
+Sud;Puglia;BA;cap;E02;0;0,000;0
+Sud;Puglia;BA;NonCap;E03;741;3308786,850;0
+Sud;Puglia;BA;cap;E03;230;2176620,270;0
+Sud;Puglia;BA;NonCap;E04;22;113082,180;0
+Sud;Puglia;BA;cap;E04;5;94556,840;0
+Sud;Puglia;BA;NonCap;E05;0;0,000;0
+Sud;Puglia;BA;cap;E05;0;0,000;0
+Sud;Puglia;BA;NonCap;E06;26;21923,190;1
+Sud;Puglia;BA;cap;E06;1;486,000;0
+Sud;Puglia;BA;NonCap;E07;279;2268127,090;568
+Sud;Puglia;BA;cap;E07;57;535185,820;66
+Sud;Puglia;BA;NonCap;E08;15;34780,720;23
+Sud;Puglia;BA;cap;E08;7;22322,670;2
+Sud;Puglia;BA;NonCap;E09;194;1177016,320;0
+Sud;Puglia;BA;cap;E09;92;2186056,050;0
+Nord Ovest;Lombardia;BG;NonCap;E01;89;3832083,100;5
+Nord Ovest;Lombardia;BG;cap;E01;13;691168,800;2
+Nord Ovest;Lombardia;BG;NonCap;E02;1;363,690;0
+Nord Ovest;Lombardia;BG;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;BG;NonCap;E03;538;2481462,220;29
+Nord Ovest;Lombardia;BG;cap;E03;77;600560,350;34
+Nord Ovest;Lombardia;BG;NonCap;E04;10;118012,720;0
+Nord Ovest;Lombardia;BG;cap;E04;3;49023,140;0
+Nord Ovest;Lombardia;BG;NonCap;E05;0;0,000;0
+Nord Ovest;Lombardia;BG;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;BG;NonCap;E06;1;1575,000;1
+Nord Ovest;Lombardia;BG;cap;E06;1;5535,000;1
+Nord Ovest;Lombardia;BG;NonCap;E07;341;1947899,010;563
+Nord Ovest;Lombardia;BG;cap;E07;37;634013,060;46
+Nord Ovest;Lombardia;BG;NonCap;E08;43;24019,570;15
+Nord Ovest;Lombardia;BG;cap;E08;1;5646,000;0
+Nord Ovest;Lombardia;BG;NonCap;E09;288;930440,160;90
+Nord Ovest;Lombardia;BG;cap;E09;16;59303,000;43
+Nord Ovest;Piemonte;BI;NonCap;E01;21;14998,680;0
+Nord Ovest;Piemonte;BI;cap;E01;6;59691,550;0
+Nord Ovest;Piemonte;BI;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;BI;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;BI;NonCap;E03;111;199720,310;0
+Nord Ovest;Piemonte;BI;cap;E03;40;115959,320;0
+Nord Ovest;Piemonte;BI;NonCap;E04;3;23526,850;0
+Nord Ovest;Piemonte;BI;cap;E04;1;3225,000;0
+Nord Ovest;Piemonte;BI;NonCap;E05;1;192,000;0
+Nord Ovest;Piemonte;BI;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;BI;NonCap;E06;2;117,390;0
+Nord Ovest;Piemonte;BI;cap;E06;0;0,000;0
+Nord Ovest;Piemonte;BI;NonCap;E07;36;64191,380;464
+Nord Ovest;Piemonte;BI;cap;E07;11;39749,640;48
+Nord Ovest;Piemonte;BI;NonCap;E08;5;1104,500;2
+Nord Ovest;Piemonte;BI;cap;E08;1;37000,000;0
+Nord Ovest;Piemonte;BI;NonCap;E09;334;137597,210;0
+Nord Ovest;Piemonte;BI;cap;E09;68;124018,400;0
+Nord Est;Veneto;BL;NonCap;E01;66;273924,320;1
+Nord Est;Veneto;BL;cap;E01;7;148201,890;0
+Nord Est;Veneto;BL;NonCap;E02;0;0,000;0
+Nord Est;Veneto;BL;cap;E02;0;0,000;0
+Nord Est;Veneto;BL;NonCap;E03;183;490218,260;5
+Nord Est;Veneto;BL;cap;E03;22;61539,770;1
+Nord Est;Veneto;BL;NonCap;E04;2;1017,000;0
+Nord Est;Veneto;BL;cap;E04;0;0,000;0
+Nord Est;Veneto;BL;NonCap;E05;2;1009,440;0
+Nord Est;Veneto;BL;cap;E05;0;0,000;0
+Nord Est;Veneto;BL;NonCap;E06;2;4350,000;0
+Nord Est;Veneto;BL;cap;E06;1;196,750;0
+Nord Est;Veneto;BL;NonCap;E07;75;98731,190;590
+Nord Est;Veneto;BL;cap;E07;3;2393,140;71
+Nord Est;Veneto;BL;NonCap;E08;12;14615,130;45
+Nord Est;Veneto;BL;cap;E08;0;0,000;0
+Nord Est;Veneto;BL;NonCap;E09;408;269786,590;27
+Nord Est;Veneto;BL;cap;E09;71;39144,990;3
+Sud;Campania;BN;NonCap;E01;26;114306,180;0
+Sud;Campania;BN;cap;E01;13;215149,200;0
+Sud;Campania;BN;NonCap;E02;0;0,000;0
+Sud;Campania;BN;cap;E02;0;0,000;0
+Sud;Campania;BN;NonCap;E03;163;376128,270;0
+Sud;Campania;BN;cap;E03;52;170467,990;0
+Sud;Campania;BN;NonCap;E04;2;481,510;0
+Sud;Campania;BN;cap;E04;0;0,000;0
+Sud;Campania;BN;NonCap;E05;0;0,000;0
+Sud;Campania;BN;cap;E05;0;0,000;0
+Sud;Campania;BN;NonCap;E06;8;768,000;1
+Sud;Campania;BN;cap;E06;0;0,000;0
+Sud;Campania;BN;NonCap;E07;75;289793,600;388
+Sud;Campania;BN;cap;E07;14;88731,500;37
+Sud;Campania;BN;NonCap;E08;27;175149,200;34
+Sud;Campania;BN;cap;E08;0;0,000;2
+Sud;Campania;BN;NonCap;E09;172;330316,700;3
+Sud;Campania;BN;cap;E09;13;62398,260;3
+Nord Est;Emilia-Romagna;BO;NonCap;E01;137;946137,740;0
+Nord Est;Emilia-Romagna;BO;cap;E01;137;14288047,520;0
+Nord Est;Emilia-Romagna;BO;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;BO;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;BO;NonCap;E03;389;1296854,760;0
+Nord Est;Emilia-Romagna;BO;cap;E03;179;1395254,860;0
+Nord Est;Emilia-Romagna;BO;NonCap;E04;3;5547,470;0
+Nord Est;Emilia-Romagna;BO;cap;E04;1;7630,650;0
+Nord Est;Emilia-Romagna;BO;NonCap;E05;1;0,050;0
+Nord Est;Emilia-Romagna;BO;cap;E05;1;1,000;0
+Nord Est;Emilia-Romagna;BO;NonCap;E06;12;40,270;0
+Nord Est;Emilia-Romagna;BO;cap;E06;0;0,000;0
+Nord Est;Emilia-Romagna;BO;NonCap;E07;118;199554,850;614
+Nord Est;Emilia-Romagna;BO;cap;E07;32;109692,540;134
+Nord Est;Emilia-Romagna;BO;NonCap;E08;46;156364,740;249
+Nord Est;Emilia-Romagna;BO;cap;E08;6;34586,500;6
+Nord Est;Emilia-Romagna;BO;NonCap;E09;519;1293506,800;0
+Nord Est;Emilia-Romagna;BO;cap;E09;71;216240,930;0
+Sud;Puglia;BR;NonCap;E01;29;129082,890;0
+Sud;Puglia;BR;cap;E01;13;595665,580;0
+Sud;Puglia;BR;NonCap;E02;0;0,000;0
+Sud;Puglia;BR;cap;E02;0;0,000;0
+Sud;Puglia;BR;NonCap;E03;196;677658,130;0
+Sud;Puglia;BR;cap;E03;51;204403,410;0
+Sud;Puglia;BR;NonCap;E04;6;13802,880;0
+Sud;Puglia;BR;cap;E04;1;29652,000;0
+Sud;Puglia;BR;NonCap;E05;1;5442,000;0
+Sud;Puglia;BR;cap;E05;37;73235,790;4
+Sud;Puglia;BR;NonCap;E06;5;4111,390;0
+Sud;Puglia;BR;cap;E06;2;4466,780;0
+Sud;Puglia;BR;NonCap;E07;84;539114,360;174
+Sud;Puglia;BR;cap;E07;15;109766,170;24
+Sud;Puglia;BR;NonCap;E08;3;1568,740;16
+Sud;Puglia;BR;cap;E08;1;7272,330;1
+Sud;Puglia;BR;NonCap;E09;77;1209877,690;0
+Sud;Puglia;BR;cap;E09;34;527128,730;1
+Nord Ovest;Lombardia;BS;NonCap;E01;126;4650900,370;4
+Nord Ovest;Lombardia;BS;cap;E01;31;956956,550;1
+Nord Ovest;Lombardia;BS;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;BS;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;BS;NonCap;E03;822;3024909,220;6
+Nord Ovest;Lombardia;BS;cap;E03;177;498725,960;1
+Nord Ovest;Lombardia;BS;NonCap;E04;5;78940,820;0
+Nord Ovest;Lombardia;BS;cap;E04;3;3601,440;0
+Nord Ovest;Lombardia;BS;NonCap;E05;3;6520,000;1
+Nord Ovest;Lombardia;BS;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;BS;NonCap;E06;44;32587,830;7
+Nord Ovest;Lombardia;BS;cap;E06;2;2361,000;1
+Nord Ovest;Lombardia;BS;NonCap;E07;94;248794,040;1413
+Nord Ovest;Lombardia;BS;cap;E07;22;282484,980;99
+Nord Ovest;Lombardia;BS;NonCap;E08;34;14451,520;144
+Nord Ovest;Lombardia;BS;cap;E08;1;10395,000;6
+Nord Ovest;Lombardia;BS;NonCap;E09;329;870557,480;24
+Nord Ovest;Lombardia;BS;cap;E09;69;65410,350;1
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E01;172;2387735,040;31
+Nord Est;Trentino-Alto Adige;BZ;cap;E01;13;1274706,550;2
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E02;0;0,000;0
+Nord Est;Trentino-Alto Adige;BZ;cap;E02;0;0,000;0
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E03;580;3485987,930;19
+Nord Est;Trentino-Alto Adige;BZ;cap;E03;39;1184477,270;4
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E04;6;20662,030;0
+Nord Est;Trentino-Alto Adige;BZ;cap;E04;1;1397488,000;0
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E05;3;7320,000;1
+Nord Est;Trentino-Alto Adige;BZ;cap;E05;3;3923,020;0
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E06;0;0,000;1
+Nord Est;Trentino-Alto Adige;BZ;cap;E06;0;0,000;0
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E07;137;345473,790;749
+Nord Est;Trentino-Alto Adige;BZ;cap;E07;5;180567,000;48
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E08;59;98591,770;137
+Nord Est;Trentino-Alto Adige;BZ;cap;E08;3;31102,770;3
+Nord Est;Trentino-Alto Adige;BZ;NonCap;E09;388;2761119,390;9
+Nord Est;Trentino-Alto Adige;BZ;cap;E09;23;244469,090;4
+Isole;Sardegna;CA;NonCap;E01;124;2226042,600;4
+Isole;Sardegna;CA;cap;E01;41;11309523,840;0
+Isole;Sardegna;CA;NonCap;E02;0;0,000;0
+Isole;Sardegna;CA;cap;E02;0;0,000;0
+Isole;Sardegna;CA;NonCap;E03;442;1580308,180;12
+Isole;Sardegna;CA;cap;E03;96;1162150,470;4
+Isole;Sardegna;CA;NonCap;E04;5;26104,630;1
+Isole;Sardegna;CA;cap;E04;0;0,000;0
+Isole;Sardegna;CA;NonCap;E05;27;5594,260;6
+Isole;Sardegna;CA;cap;E05;1;186,000;0
+Isole;Sardegna;CA;NonCap;E06;9;9206,000;3
+Isole;Sardegna;CA;cap;E06;2;30000,000;0
+Isole;Sardegna;CA;NonCap;E07;124;696331,770;399
+Isole;Sardegna;CA;cap;E07;24;382228,820;40
+Isole;Sardegna;CA;NonCap;E08;43;72357,790;39
+Isole;Sardegna;CA;cap;E08;0;0,000;1
+Isole;Sardegna;CA;NonCap;E09;233;701687,850;60
+Isole;Sardegna;CA;cap;E09;35;641890,300;4
+Sud;Molise;CB;NonCap;E01;40;250561,930;39
+Sud;Molise;CB;cap;E01;5;283212,030;3
+Sud;Molise;CB;NonCap;E02;1;309,870;0
+Sud;Molise;CB;cap;E02;0;0,000;0
+Sud;Molise;CB;NonCap;E03;189;415058,360;10
+Sud;Molise;CB;cap;E03;40;370047,760;0
+Sud;Molise;CB;NonCap;E04;1;1803,470;0
+Sud;Molise;CB;cap;E04;2;58894,680;0
+Sud;Molise;CB;NonCap;E05;0;0,000;0
+Sud;Molise;CB;cap;E05;0;0,000;0
+Sud;Molise;CB;NonCap;E06;1;315,000;7
+Sud;Molise;CB;cap;E06;0;0,000;0
+Sud;Molise;CB;NonCap;E07;85;347456,330;257
+Sud;Molise;CB;cap;E07;7;72675,300;21
+Sud;Molise;CB;NonCap;E08;5;16491,880;3
+Sud;Molise;CB;cap;E08;2;43635,600;3
+Sud;Molise;CB;NonCap;E09;140;521980,690;25
+Sud;Molise;CB;cap;E09;11;53720,910;2
+Sud;Campania;CE;NonCap;E01;90;1423923,640;1
+Sud;Campania;CE;cap;E01;1;187698,300;0
+Sud;Campania;CE;NonCap;E02;0;0,000;0
+Sud;Campania;CE;cap;E02;0;0,000;0
+Sud;Campania;CE;NonCap;E03;463;1915198,110;2
+Sud;Campania;CE;cap;E03;31;141146,130;2
+Sud;Campania;CE;NonCap;E04;12;102987,780;0
+Sud;Campania;CE;cap;E04;0;0,000;0
+Sud;Campania;CE;NonCap;E05;4;11741,810;0
+Sud;Campania;CE;cap;E05;0;0,000;0
+Sud;Campania;CE;NonCap;E06;16;2373,950;0
+Sud;Campania;CE;cap;E06;1;67,500;0
+Sud;Campania;CE;NonCap;E07;137;1406346,200;708
+Sud;Campania;CE;cap;E07;17;110165,280;58
+Sud;Campania;CE;NonCap;E08;10;73112,760;75
+Sud;Campania;CE;cap;E08;0;0,000;1
+Sud;Campania;CE;NonCap;E09;173;574440,530;6
+Sud;Campania;CE;cap;E09;8;10358,380;0
+Sud;Abruzzo;CH;NonCap;E01;106;576976,260;0
+Sud;Abruzzo;CH;cap;E01;4;37238,070;0
+Sud;Abruzzo;CH;NonCap;E02;0;0,000;0
+Sud;Abruzzo;CH;cap;E02;0;0,000;0
+Sud;Abruzzo;CH;NonCap;E03;308;835017,470;0
+Sud;Abruzzo;CH;cap;E03;51;330752,650;0
+Sud;Abruzzo;CH;NonCap;E04;5;11772,410;0
+Sud;Abruzzo;CH;cap;E04;0;0,000;0
+Sud;Abruzzo;CH;NonCap;E05;0;0,000;0
+Sud;Abruzzo;CH;cap;E05;0;0,000;0
+Sud;Abruzzo;CH;NonCap;E06;46;60488,610;0
+Sud;Abruzzo;CH;cap;E06;8;19808,460;0
+Sud;Abruzzo;CH;NonCap;E07;126;240760,890;435
+Sud;Abruzzo;CH;cap;E07;16;151596,060;37
+Sud;Abruzzo;CH;NonCap;E08;5;1450,110;3
+Sud;Abruzzo;CH;cap;E08;0;0,000;0
+Sud;Abruzzo;CH;NonCap;E09;419;1304840,330;0
+Sud;Abruzzo;CH;cap;E09;32;138566,200;0
+Isole;Sicilia;CL;NonCap;E01;15;77547,190;0
+Isole;Sicilia;CL;cap;E01;12;110586,980;0
+Isole;Sicilia;CL;NonCap;E02;0;0,000;0
+Isole;Sicilia;CL;cap;E02;0;0,000;0
+Isole;Sicilia;CL;NonCap;E03;90;250580,310;0
+Isole;Sicilia;CL;cap;E03;56;143334,750;0
+Isole;Sicilia;CL;NonCap;E04;1;4302,290;0
+Isole;Sicilia;CL;cap;E04;0;0,000;0
+Isole;Sicilia;CL;NonCap;E05;0;0,000;0
+Isole;Sicilia;CL;cap;E05;0;0,000;0
+Isole;Sicilia;CL;NonCap;E06;9;2057,000;0
+Isole;Sicilia;CL;cap;E06;0;0,000;0
+Isole;Sicilia;CL;NonCap;E07;35;314077,300;180
+Isole;Sicilia;CL;cap;E07;13;204016,720;49
+Isole;Sicilia;CL;NonCap;E08;5;38066,500;5
+Isole;Sicilia;CL;cap;E08;2;215,850;1
+Isole;Sicilia;CL;NonCap;E09;63;224609,800;0
+Isole;Sicilia;CL;cap;E09;28;215763,650;0
+Nord Ovest;Piemonte;CN;NonCap;E01;114;1078870,710;79
+Nord Ovest;Piemonte;CN;cap;E01;17;402341,720;7
+Nord Ovest;Piemonte;CN;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;CN;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;CN;NonCap;E03;783;2024268,870;25
+Nord Ovest;Piemonte;CN;cap;E03;66;349104,330;14
+Nord Ovest;Piemonte;CN;NonCap;E04;43;102897,260;3
+Nord Ovest;Piemonte;CN;cap;E04;7;131296,850;1
+Nord Ovest;Piemonte;CN;NonCap;E05;14;39038,210;8
+Nord Ovest;Piemonte;CN;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;CN;NonCap;E06;31;8576,820;7
+Nord Ovest;Piemonte;CN;cap;E06;1;9017,340;0
+Nord Ovest;Piemonte;CN;NonCap;E07;107;206217,930;2656
+Nord Ovest;Piemonte;CN;cap;E07;7;29362,740;46
+Nord Ovest;Piemonte;CN;NonCap;E08;53;83695,790;33
+Nord Ovest;Piemonte;CN;cap;E08;6;0,130;1
+Nord Ovest;Piemonte;CN;NonCap;E09;928;2532952,680;108
+Nord Ovest;Piemonte;CN;cap;E09;22;132627,160;3
+Nord Ovest;Lombardia;CO;NonCap;E01;84;208268,780;0
+Nord Ovest;Lombardia;CO;cap;E01;20;122744,830;0
+Nord Ovest;Lombardia;CO;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;CO;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;CO;NonCap;E03;297;1076306,470;0
+Nord Ovest;Lombardia;CO;cap;E03;93;321343,440;1
+Nord Ovest;Lombardia;CO;NonCap;E04;5;72647,620;1
+Nord Ovest;Lombardia;CO;cap;E04;2;101039,630;0
+Nord Ovest;Lombardia;CO;NonCap;E05;0;0,000;0
+Nord Ovest;Lombardia;CO;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;CO;NonCap;E06;1;50,000;0
+Nord Ovest;Lombardia;CO;cap;E06;1;100,000;0
+Nord Ovest;Lombardia;CO;NonCap;E07;94;457900,030;709
+Nord Ovest;Lombardia;CO;cap;E07;13;91576,200;51
+Nord Ovest;Lombardia;CO;NonCap;E08;38;40368,700;430
+Nord Ovest;Lombardia;CO;cap;E08;1;30660,000;9
+Nord Ovest;Lombardia;CO;NonCap;E09;461;593952,180;1
+Nord Ovest;Lombardia;CO;cap;E09;71;91611,470;3
+Nord Ovest;Lombardia;CR;NonCap;E01;30;98070,160;0
+Nord Ovest;Lombardia;CR;cap;E01;9;56689,960;0
+Nord Ovest;Lombardia;CR;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;CR;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;CR;NonCap;E03;242;740573,290;0
+Nord Ovest;Lombardia;CR;cap;E03;44;327503,570;0
+Nord Ovest;Lombardia;CR;NonCap;E04;10;31871,090;0
+Nord Ovest;Lombardia;CR;cap;E04;10;116070,030;0
+Nord Ovest;Lombardia;CR;NonCap;E05;5;16978,790;0
+Nord Ovest;Lombardia;CR;cap;E05;2;11624,790;0
+Nord Ovest;Lombardia;CR;NonCap;E06;2;103,300;0
+Nord Ovest;Lombardia;CR;cap;E06;0;0,000;0
+Nord Ovest;Lombardia;CR;NonCap;E07;473;159433,520;3
+Nord Ovest;Lombardia;CR;cap;E07;46;16808,680;2
+Nord Ovest;Lombardia;CR;NonCap;E08;173;12368,470;0
+Nord Ovest;Lombardia;CR;cap;E08;3;11308,660;0
+Nord Ovest;Lombardia;CR;NonCap;E09;188;386722,310;0
+Nord Ovest;Lombardia;CR;cap;E09;16;37558,650;0
+Sud;Calabria;CS;NonCap;E01;102;746798,290;0
+Sud;Calabria;CS;cap;E01;9;413087,760;0
+Sud;Calabria;CS;NonCap;E02;0;0,000;0
+Sud;Calabria;CS;cap;E02;0;0,000;0
+Sud;Calabria;CS;NonCap;E03;439;1558024,750;0
+Sud;Calabria;CS;cap;E03;20;72913,010;0
+Sud;Calabria;CS;NonCap;E04;4;4973,100;0
+Sud;Calabria;CS;cap;E04;1;5009,630;0
+Sud;Calabria;CS;NonCap;E05;1;7810,000;0
+Sud;Calabria;CS;cap;E05;0;0,000;0
+Sud;Calabria;CS;NonCap;E06;22;19028,040;0
+Sud;Calabria;CS;cap;E06;0;0,000;0
+Sud;Calabria;CS;NonCap;E07;252;932748,310;784
+Sud;Calabria;CS;cap;E07;22;162788,900;33
+Sud;Calabria;CS;NonCap;E08;26;241991,800;0
+Sud;Calabria;CS;cap;E08;0;0,000;0
+Sud;Calabria;CS;NonCap;E09;329;1755458,860;2
+Sud;Calabria;CS;cap;E09;7;28558,340;0
+Isole;Sicilia;CT;NonCap;E01;83;527298,090;0
+Isole;Sicilia;CT;cap;E01;20;6833666,280;0
+Isole;Sicilia;CT;NonCap;E02;0;0,000;0
+Isole;Sicilia;CT;cap;E02;0;0,000;0
+Isole;Sicilia;CT;NonCap;E03;381;1342897,290;0
+Isole;Sicilia;CT;cap;E03;141;471095,130;0
+Isole;Sicilia;CT;NonCap;E04;4;65881,140;0
+Isole;Sicilia;CT;cap;E04;0;0,000;0
+Isole;Sicilia;CT;NonCap;E05;1;640,000;0
+Isole;Sicilia;CT;cap;E05;0;0,000;0
+Isole;Sicilia;CT;NonCap;E06;0;0,000;0
+Isole;Sicilia;CT;cap;E06;1;1851,840;0
+Isole;Sicilia;CT;NonCap;E07;179;957373,030;528
+Isole;Sicilia;CT;cap;E07;41;254560,720;117
+Isole;Sicilia;CT;NonCap;E08;12;64201,210;31
+Isole;Sicilia;CT;cap;E08;18;18214,000;0
+Isole;Sicilia;CT;NonCap;E09;116;470714,400;0
+Isole;Sicilia;CT;cap;E09;23;349429,760;0
+Sud;Calabria;CZ;NonCap;E01;92;2791155,420;0
+Sud;Calabria;CZ;cap;E01;10;313951,000;0
+Sud;Calabria;CZ;NonCap;E02;0;0,000;0
+Sud;Calabria;CZ;cap;E02;0;0,000;0
+Sud;Calabria;CZ;NonCap;E03;233;814685,080;1
+Sud;Calabria;CZ;cap;E03;54;181437,380;0
+Sud;Calabria;CZ;NonCap;E04;9;2601,840;0
+Sud;Calabria;CZ;cap;E04;1;11856,000;0
+Sud;Calabria;CZ;NonCap;E05;0;0,000;0
+Sud;Calabria;CZ;cap;E05;0;0,000;0
+Sud;Calabria;CZ;NonCap;E06;3;4300,470;0
+Sud;Calabria;CZ;cap;E06;0;0,000;0
+Sud;Calabria;CZ;NonCap;E07;113;476144,970;261
+Sud;Calabria;CZ;cap;E07;27;182681,160;29
+Sud;Calabria;CZ;NonCap;E08;7;5133,970;5
+Sud;Calabria;CZ;cap;E08;2;4374,000;1
+Sud;Calabria;CZ;NonCap;E09;145;356244,680;0
+Sud;Calabria;CZ;cap;E09;16;232273,100;0
+Isole;Sicilia;EN;NonCap;E01;15;52976,880;0
+Isole;Sicilia;EN;cap;E01;3;15463,300;0
+Isole;Sicilia;EN;NonCap;E02;0;0,000;0
+Isole;Sicilia;EN;cap;E02;0;0,000;0
+Isole;Sicilia;EN;NonCap;E03;95;253060,890;0
+Isole;Sicilia;EN;cap;E03;17;155991,960;0
+Isole;Sicilia;EN;NonCap;E04;5;4987,360;0
+Isole;Sicilia;EN;cap;E04;0;0,000;0
+Isole;Sicilia;EN;NonCap;E05;0;0,000;0
+Isole;Sicilia;EN;cap;E05;0;0,000;0
+Isole;Sicilia;EN;NonCap;E06;3;66,560;0
+Isole;Sicilia;EN;cap;E06;0;0,000;0
+Isole;Sicilia;EN;NonCap;E07;29;418089,800;263
+Isole;Sicilia;EN;cap;E07;11;111963,510;36
+Isole;Sicilia;EN;NonCap;E08;6;41098,020;12
+Isole;Sicilia;EN;cap;E08;0;0,000;1
+Isole;Sicilia;EN;NonCap;E09;104;610070,800;0
+Isole;Sicilia;EN;cap;E09;16;13491,730;0
+Nord Est;Emilia-Romagna;FE;NonCap;E01;34;137126,120;0
+Nord Est;Emilia-Romagna;FE;cap;E01;21;237078,210;0
+Nord Est;Emilia-Romagna;FE;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;FE;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;FE;NonCap;E03;241;789666,630;0
+Nord Est;Emilia-Romagna;FE;cap;E03;94;413238,890;0
+Nord Est;Emilia-Romagna;FE;NonCap;E04;2;3441,000;0
+Nord Est;Emilia-Romagna;FE;cap;E04;1;628,000;0
+Nord Est;Emilia-Romagna;FE;NonCap;E05;2;4036,110;0
+Nord Est;Emilia-Romagna;FE;cap;E05;1;1,000;0
+Nord Est;Emilia-Romagna;FE;NonCap;E06;5;415,020;0
+Nord Est;Emilia-Romagna;FE;cap;E06;1;134,000;0
+Nord Est;Emilia-Romagna;FE;NonCap;E07;43;107347,330;169
+Nord Est;Emilia-Romagna;FE;cap;E07;27;128077,880;86
+Nord Est;Emilia-Romagna;FE;NonCap;E08;7;44378,190;76
+Nord Est;Emilia-Romagna;FE;cap;E08;2;21957,000;39
+Nord Est;Emilia-Romagna;FE;NonCap;E09;225;831266,860;0
+Nord Est;Emilia-Romagna;FE;cap;E09;62;516289,510;0
+Sud;Puglia;FG;NonCap;E01;68;414874,680;0
+Sud;Puglia;FG;cap;E01;17;1266487,760;0
+Sud;Puglia;FG;NonCap;E02;0;0,000;0
+Sud;Puglia;FG;cap;E02;0;0,000;0
+Sud;Puglia;FG;NonCap;E03;377;1306401,770;0
+Sud;Puglia;FG;cap;E03;101;326380,820;0
+Sud;Puglia;FG;NonCap;E04;9;32999,910;0
+Sud;Puglia;FG;cap;E04;2;5630,000;0
+Sud;Puglia;FG;NonCap;E05;0;0,000;0
+Sud;Puglia;FG;cap;E05;0;0,000;0
+Sud;Puglia;FG;NonCap;E06;15;5513,490;7
+Sud;Puglia;FG;cap;E06;1;3780,460;0
+Sud;Puglia;FG;NonCap;E07;147;1301202,790;377
+Sud;Puglia;FG;cap;E07;24;288629,490;34
+Sud;Puglia;FG;NonCap;E08;0;0,000;1
+Sud;Puglia;FG;cap;E08;0;0,000;1
+Sud;Puglia;FG;NonCap;E09;241;2284656,030;6
+Sud;Puglia;FG;cap;E09;35;450543,180;1
+Centro;Toscana;FI;NonCap;E01;97;1390775,880;0
+Centro;Toscana;FI;cap;E01;47;4074021,450;0
+Centro;Toscana;FI;NonCap;E02;1;362,000;0
+Centro;Toscana;FI;cap;E02;0;0,000;0
+Centro;Toscana;FI;NonCap;E03;424;1414413,510;3
+Centro;Toscana;FI;cap;E03;192;834378,620;0
+Centro;Toscana;FI;NonCap;E04;3;4989,650;0
+Centro;Toscana;FI;cap;E04;0;0,000;0
+Centro;Toscana;FI;NonCap;E05;2;1011,650;0
+Centro;Toscana;FI;cap;E05;0;0,000;0
+Centro;Toscana;FI;NonCap;E06;11;1064,920;0
+Centro;Toscana;FI;cap;E06;0;0,000;0
+Centro;Toscana;FI;NonCap;E07;214;752549,910;203
+Centro;Toscana;FI;cap;E07;55;416302,400;49
+Centro;Toscana;FI;NonCap;E08;9;7163,980;1
+Centro;Toscana;FI;cap;E08;11;3131,270;1
+Centro;Toscana;FI;NonCap;E09;402;1908239,710;7
+Centro;Toscana;FI;cap;E09;47;291165,870;0
+Nord Est;Emilia-Romagna;FO;NonCap;E01;29;125115,100;0
+Nord Est;Emilia-Romagna;FO;cap;E01;16;169451,980;0
+Nord Est;Emilia-Romagna;FO;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;FO;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;FO;NonCap;E03;219;450992,960;0
+Nord Est;Emilia-Romagna;FO;cap;E03;69;186030,890;0
+Nord Est;Emilia-Romagna;FO;NonCap;E04;6;4266,910;0
+Nord Est;Emilia-Romagna;FO;cap;E04;1;25306,390;0
+Nord Est;Emilia-Romagna;FO;NonCap;E05;1;35181,270;0
+Nord Est;Emilia-Romagna;FO;cap;E05;2;96,030;0
+Nord Est;Emilia-Romagna;FO;NonCap;E06;23;926,050;0
+Nord Est;Emilia-Romagna;FO;cap;E06;2;23193,750;0
+Nord Est;Emilia-Romagna;FO;NonCap;E07;83;75696,400;465
+Nord Est;Emilia-Romagna;FO;cap;E07;28;16103,750;60
+Nord Est;Emilia-Romagna;FO;NonCap;E08;48;6786,860;258
+Nord Est;Emilia-Romagna;FO;cap;E08;59;585,150;53
+Nord Est;Emilia-Romagna;FO;NonCap;E09;479;2566380,790;0
+Nord Est;Emilia-Romagna;FO;cap;E09;124;305516,900;0
+Centro;Lazio;FR;NonCap;E01;46;538917,050;0
+Centro;Lazio;FR;cap;E01;8;43950,300;1
+Centro;Lazio;FR;NonCap;E02;0;0,000;0
+Centro;Lazio;FR;cap;E02;0;0,000;0
+Centro;Lazio;FR;NonCap;E03;392;1463780,750;8
+Centro;Lazio;FR;cap;E03;50;211211,220;0
+Centro;Lazio;FR;NonCap;E04;1;357,900;3
+Centro;Lazio;FR;cap;E04;0;0,000;0
+Centro;Lazio;FR;NonCap;E05;1;104,700;0
+Centro;Lazio;FR;cap;E05;0;0,000;0
+Centro;Lazio;FR;NonCap;E06;9;2017,150;4
+Centro;Lazio;FR;cap;E06;0;0,000;0
+Centro;Lazio;FR;NonCap;E07;61;183762,430;646
+Centro;Lazio;FR;cap;E07;2;12180,000;16
+Centro;Lazio;FR;NonCap;E08;14;235847,450;27
+Centro;Lazio;FR;cap;E08;1;155880,000;1
+Centro;Lazio;FR;NonCap;E09;333;1005695,010;23
+Centro;Lazio;FR;cap;E09;11;53236,740;4
+Nord Ovest;Liguria;GE;NonCap;E01;68;682687,050;2
+Nord Ovest;Liguria;GE;cap;E01;153;14654077,970;3
+Nord Ovest;Liguria;GE;NonCap;E02;1;36,150;0
+Nord Ovest;Liguria;GE;cap;E02;1;85,320;0
+Nord Ovest;Liguria;GE;NonCap;E03;223;934459,590;8
+Nord Ovest;Liguria;GE;cap;E03;425;778633,110;10
+Nord Ovest;Liguria;GE;NonCap;E04;0;0,000;0
+Nord Ovest;Liguria;GE;cap;E04;6;16774,750;0
+Nord Ovest;Liguria;GE;NonCap;E05;1;327,000;0
+Nord Ovest;Liguria;GE;cap;E05;9;126060,000;3
+Nord Ovest;Liguria;GE;NonCap;E06;3;6054,030;1
+Nord Ovest;Liguria;GE;cap;E06;3;300,000;1
+Nord Ovest;Liguria;GE;NonCap;E07;46;184980,260;620
+Nord Ovest;Liguria;GE;cap;E07;39;222116,560;326
+Nord Ovest;Liguria;GE;NonCap;E08;6;100373,000;224
+Nord Ovest;Liguria;GE;cap;E08;2;200,000;17
+Nord Ovest;Liguria;GE;NonCap;E09;148;229760,830;21
+Nord Ovest;Liguria;GE;cap;E09;199;292909,480;12
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E01;141;1885455,830;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E01;16;211551,690;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E03;137;266300,970;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E03;36;100664,080;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E04;1;0,070;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E04;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E05;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E05;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E06;2;3,000;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E06;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E07;15;12038,350;100
+Nord Est;Friuli- Venezia Giulia;GO;cap;E07;5;1572,620;25
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E08;13;6304,390;40
+Nord Est;Friuli- Venezia Giulia;GO;cap;E08;2;1222,800;6
+Nord Est;Friuli- Venezia Giulia;GO;NonCap;E09;46;249358,690;0
+Nord Est;Friuli- Venezia Giulia;GO;cap;E09;8;23660,060;0
+Centro;Toscana;GR;NonCap;E01;32;171015,970;0
+Centro;Toscana;GR;cap;E01;15;147702,430;0
+Centro;Toscana;GR;NonCap;E02;0;0,000;0
+Centro;Toscana;GR;cap;E02;0;0,000;0
+Centro;Toscana;GR;NonCap;E03;202;587794,730;0
+Centro;Toscana;GR;cap;E03;67;240863,450;0
+Centro;Toscana;GR;NonCap;E04;0;0,000;0
+Centro;Toscana;GR;cap;E04;0;0,000;0
+Centro;Toscana;GR;NonCap;E05;3;62018,620;0
+Centro;Toscana;GR;cap;E05;1;2928,310;0
+Centro;Toscana;GR;NonCap;E06;31;11957,830;1
+Centro;Toscana;GR;cap;E06;2;1471,000;0
+Centro;Toscana;GR;NonCap;E07;182;476267,310;146
+Centro;Toscana;GR;cap;E07;51;266263,380;3
+Centro;Toscana;GR;NonCap;E08;8;10731,190;23
+Centro;Toscana;GR;cap;E08;2;14382,900;0
+Centro;Toscana;GR;NonCap;E09;214;356927,680;0
+Centro;Toscana;GR;cap;E09;20;378691,810;0
+Nord Ovest;Liguria;IM;NonCap;E01;55;1403470,720;0
+Nord Ovest;Liguria;IM;cap;E01;7;82149,770;0
+Nord Ovest;Liguria;IM;NonCap;E02;0;0,000;0
+Nord Ovest;Liguria;IM;cap;E02;0;0,000;0
+Nord Ovest;Liguria;IM;NonCap;E03;207;641978,150;0
+Nord Ovest;Liguria;IM;cap;E03;47;145103,130;0
+Nord Ovest;Liguria;IM;NonCap;E04;5;12237,690;0
+Nord Ovest;Liguria;IM;cap;E04;0;0,000;0
+Nord Ovest;Liguria;IM;NonCap;E05;6;22090,790;0
+Nord Ovest;Liguria;IM;cap;E05;0;0,000;0
+Nord Ovest;Liguria;IM;NonCap;E06;3;1274,120;0
+Nord Ovest;Liguria;IM;cap;E06;3;315,620;0
+Nord Ovest;Liguria;IM;NonCap;E07;77;188340,300;702
+Nord Ovest;Liguria;IM;cap;E07;15;68310,710;50
+Nord Ovest;Liguria;IM;NonCap;E08;8;14088,290;124
+Nord Ovest;Liguria;IM;cap;E08;0;0,000;11
+Nord Ovest;Liguria;IM;NonCap;E09;124;494302,180;0
+Nord Ovest;Liguria;IM;cap;E09;59;295467,590;0
+Sud;Molise;IS;NonCap;E01;32;103440,860;6
+Sud;Molise;IS;cap;E01;4;85203,840;0
+Sud;Molise;IS;NonCap;E02;0;0,000;0
+Sud;Molise;IS;cap;E02;0;0,000;0
+Sud;Molise;IS;NonCap;E03;78;232091,250;4
+Sud;Molise;IS;cap;E03;19;62968,420;0
+Sud;Molise;IS;NonCap;E04;0;0,000;0
+Sud;Molise;IS;cap;E04;2;17246,000;0
+Sud;Molise;IS;NonCap;E05;0;0,000;0
+Sud;Molise;IS;cap;E05;0;0,000;0
+Sud;Molise;IS;NonCap;E06;2;210,000;8
+Sud;Molise;IS;cap;E06;0;0,000;0
+Sud;Molise;IS;NonCap;E07;27;81959,020;283
+Sud;Molise;IS;cap;E07;0;0,000;18
+Sud;Molise;IS;NonCap;E08;0;0,000;1
+Sud;Molise;IS;cap;E08;0;0,000;0
+Sud;Molise;IS;NonCap;E09;82;194854,310;19
+Sud;Molise;IS;cap;E09;17;110817,290;2
+Sud;Calabria;KR;NonCap;E01;31;298221,270;4
+Sud;Calabria;KR;cap;E01;6;111256,300;4
+Sud;Calabria;KR;NonCap;E02;0;0,000;0
+Sud;Calabria;KR;cap;E02;0;0,000;0
+Sud;Calabria;KR;NonCap;E03;58;175729,080;7
+Sud;Calabria;KR;cap;E03;28;136839,020;0
+Sud;Calabria;KR;NonCap;E04;4;5166,320;0
+Sud;Calabria;KR;cap;E04;0;0,000;0
+Sud;Calabria;KR;NonCap;E05;0;0,000;0
+Sud;Calabria;KR;cap;E05;0;0,000;0
+Sud;Calabria;KR;NonCap;E06;2;1607,870;2
+Sud;Calabria;KR;cap;E06;3;3784,080;3
+Sud;Calabria;KR;NonCap;E07;51;124178,860;113
+Sud;Calabria;KR;cap;E07;17;83330,040;16
+Sud;Calabria;KR;NonCap;E08;2;16402,500;0
+Sud;Calabria;KR;cap;E08;8;44297,000;0
+Sud;Calabria;KR;NonCap;E09;36;212534,190;1
+Sud;Calabria;KR;cap;E09;11;92546,410;0
+Nord Ovest;Lombardia;LC;NonCap;E01;43;202614,260;1
+Nord Ovest;Lombardia;LC;cap;E01;7;204146,500;2
+Nord Ovest;Lombardia;LC;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;LC;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;LC;NonCap;E03;129;531181,020;6
+Nord Ovest;Lombardia;LC;cap;E03;35;95596,180;2
+Nord Ovest;Lombardia;LC;NonCap;E04;6;11621,540;14
+Nord Ovest;Lombardia;LC;cap;E04;1;4883,040;0
+Nord Ovest;Lombardia;LC;NonCap;E05;1;3705,000;0
+Nord Ovest;Lombardia;LC;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;LC;NonCap;E06;0;0,000;2
+Nord Ovest;Lombardia;LC;cap;E06;0;0,000;0
+Nord Ovest;Lombardia;LC;NonCap;E07;64;102267,700;449
+Nord Ovest;Lombardia;LC;cap;E07;18;7984,000;37
+Nord Ovest;Lombardia;LC;NonCap;E08;9;18967,380;211
+Nord Ovest;Lombardia;LC;cap;E08;0;0,000;21
+Nord Ovest;Lombardia;LC;NonCap;E09;221;629045,920;138
+Nord Ovest;Lombardia;LC;cap;E09;15;79711,060;23
+Sud;Puglia;LE;NonCap;E01;68;1690213,040;0
+Sud;Puglia;LE;cap;E01;8;105402,280;0
+Sud;Puglia;LE;NonCap;E02;0;0,000;0
+Sud;Puglia;LE;cap;E02;0;0,000;0
+Sud;Puglia;LE;NonCap;E03;469;1258315,180;1
+Sud;Puglia;LE;cap;E03;70;201086,080;0
+Sud;Puglia;LE;NonCap;E04;19;50914,980;0
+Sud;Puglia;LE;cap;E04;1;1857,000;0
+Sud;Puglia;LE;NonCap;E05;6;9401,100;0
+Sud;Puglia;LE;cap;E05;1;16522,200;0
+Sud;Puglia;LE;NonCap;E06;41;14084,120;0
+Sud;Puglia;LE;cap;E06;1;3000,000;0
+Sud;Puglia;LE;NonCap;E07;94;214320,720;736
+Sud;Puglia;LE;cap;E07;8;24618,090;61
+Sud;Puglia;LE;NonCap;E08;7;9747,850;11
+Sud;Puglia;LE;cap;E08;1;392,510;0
+Sud;Puglia;LE;NonCap;E09;161;1692628,560;0
+Sud;Puglia;LE;cap;E09;17;62831,010;0
+Centro;Toscana;LI;cap;E01;84;4209369,710;2
+Centro;Toscana;LI;NonCap;E01;100;562233,530;2
+Centro;Toscana;LI;cap;E02;2;2178,860;0
+Centro;Toscana;LI;NonCap;E02;0;0,000;0
+Centro;Toscana;LI;cap;E03;78;257621,310;4
+Centro;Toscana;LI;NonCap;E03;180;691688,430;6
+Centro;Toscana;LI;cap;E04;1;59960,650;0
+Centro;Toscana;LI;NonCap;E04;3;9794,960;0
+Centro;Toscana;LI;cap;E05;1;306,000;0
+Centro;Toscana;LI;NonCap;E05;7;29305,100;1
+Centro;Toscana;LI;cap;E06;11;96479,500;2
+Centro;Toscana;LI;NonCap;E06;19;16538,300;4
+Centro;Toscana;LI;cap;E07;40;259170,890;31
+Centro;Toscana;LI;NonCap;E07;88;331514,950;68
+Centro;Toscana;LI;cap;E08;4;71236,800;0
+Centro;Toscana;LI;NonCap;E08;28;116281,300;10
+Centro;Toscana;LI;cap;E09;73;512407,420;6
+Centro;Toscana;LI;NonCap;E09;229;700068,270;25
+Nord Ovest;Lombardia;LO;cap;E01;2;32159,400;0
+Nord Ovest;Lombardia;LO;NonCap;E01;30;155504,540;0
+Nord Ovest;Lombardia;LO;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;LO;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;LO;cap;E03;25;125233,830;0
+Nord Ovest;Lombardia;LO;NonCap;E03;126;387896,800;0
+Nord Ovest;Lombardia;LO;cap;E04;0;0,000;0
+Nord Ovest;Lombardia;LO;NonCap;E04;4;3486,320;0
+Nord Ovest;Lombardia;LO;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;LO;NonCap;E05;0;0,000;0
+Nord Ovest;Lombardia;LO;cap;E06;0;0,000;0
+Nord Ovest;Lombardia;LO;NonCap;E06;1;4516,420;0
+Nord Ovest;Lombardia;LO;cap;E07;14;51161,700;35
+Nord Ovest;Lombardia;LO;NonCap;E07;53;136013,070;182
+Nord Ovest;Lombardia;LO;cap;E08;0;0,000;1
+Nord Ovest;Lombardia;LO;NonCap;E08;21;85176,210;16
+Nord Ovest;Lombardia;LO;cap;E09;11;42130,770;0
+Nord Ovest;Lombardia;LO;NonCap;E09;159;379566,170;0
+Centro;Lazio;LT;NonCap;E01;41;355836,270;6
+Centro;Lazio;LT;cap;E01;12;111588,090;0
+Centro;Lazio;LT;NonCap;E02;0;0,000;1
+Centro;Lazio;LT;cap;E02;0;0,000;0
+Centro;Lazio;LT;NonCap;E03;278;1127959,220;16
+Centro;Lazio;LT;cap;E03;117;386735,680;1
+Centro;Lazio;LT;NonCap;E04;2;5547,000;4
+Centro;Lazio;LT;cap;E04;1;7146,000;0
+Centro;Lazio;LT;NonCap;E05;1;2046,000;1
+Centro;Lazio;LT;cap;E05;0;0,000;0
+Centro;Lazio;LT;NonCap;E06;5;8617,770;15
+Centro;Lazio;LT;cap;E06;1;960,000;0
+Centro;Lazio;LT;NonCap;E07;133;997612,950;170
+Centro;Lazio;LT;cap;E07;27;457105,070;10
+Centro;Lazio;LT;NonCap;E08;7;118697,280;24
+Centro;Lazio;LT;cap;E08;4;72554,000;1
+Centro;Lazio;LT;NonCap;E09;126;365764,290;93
+Centro;Lazio;LT;cap;E09;27;359249,440;3
+Centro;Toscana;LU;NonCap;E01;58;264306,680;8
+Centro;Toscana;LU;cap;E01;18;148206,760;4
+Centro;Toscana;LU;NonCap;E02;0;0,000;1
+Centro;Toscana;LU;cap;E02;0;0,000;0
+Centro;Toscana;LU;NonCap;E03;238;721853,010;25
+Centro;Toscana;LU;cap;E03;73;396232,680;2
+Centro;Toscana;LU;NonCap;E04;2;1684,420;0
+Centro;Toscana;LU;cap;E04;1;48000,000;0
+Centro;Toscana;LU;NonCap;E05;1;16422,000;2
+Centro;Toscana;LU;cap;E05;0;0,000;0
+Centro;Toscana;LU;NonCap;E06;2;618,760;9
+Centro;Toscana;LU;cap;E06;0;0,000;3
+Centro;Toscana;LU;NonCap;E07;80;132695,960;848
+Centro;Toscana;LU;cap;E07;107;333774,970;113
+Centro;Toscana;LU;NonCap;E08;16;34075,590;287
+Centro;Toscana;LU;cap;E08;0;0,000;72
+Centro;Toscana;LU;NonCap;E09;103;357664,040;251
+Centro;Toscana;LU;cap;E09;41;538382,500;33
+Centro;Marche;MC;NonCap;E01;35;47036,030;0
+Centro;Marche;MC;cap;E01;10;30349,510;0
+Centro;Marche;MC;NonCap;E02;0;0,000;0
+Centro;Marche;MC;cap;E02;0;0,000;0
+Centro;Marche;MC;NonCap;E03;356;591912,040;0
+Centro;Marche;MC;cap;E03;41;111690,370;0
+Centro;Marche;MC;NonCap;E04;1;62,000;0
+Centro;Marche;MC;cap;E04;0;0,000;0
+Centro;Marche;MC;NonCap;E05;0;0,000;0
+Centro;Marche;MC;cap;E05;0;0,000;0
+Centro;Marche;MC;NonCap;E06;28;2070,580;0
+Centro;Marche;MC;cap;E06;1;61,970;0
+Centro;Marche;MC;NonCap;E07;83;84861,590;838
+Centro;Marche;MC;cap;E07;6;8419,120;29
+Centro;Marche;MC;NonCap;E08;2;32,990;1
+Centro;Marche;MC;cap;E08;0;0,000;0
+Centro;Marche;MC;NonCap;E09;406;336069,060;0
+Centro;Marche;MC;cap;E09;16;47191,170;0
+Isole;Sicilia;ME;NonCap;E01;79;930051,270;0
+Isole;Sicilia;ME;cap;E01;21;2126108,910;0
+Isole;Sicilia;ME;NonCap;E02;0;0,000;0
+Isole;Sicilia;ME;cap;E02;0;0,000;0
+Isole;Sicilia;ME;NonCap;E03;256;978278,170;0
+Isole;Sicilia;ME;cap;E03;87;217133,370;0
+Isole;Sicilia;ME;NonCap;E04;4;3618,820;0
+Isole;Sicilia;ME;cap;E04;1;28007,970;0
+Isole;Sicilia;ME;NonCap;E05;4;3580,050;0
+Isole;Sicilia;ME;cap;E05;12;156303,850;0
+Isole;Sicilia;ME;NonCap;E06;10;17745,670;0
+Isole;Sicilia;ME;cap;E06;3;1895,000;0
+Isole;Sicilia;ME;NonCap;E07;805;3470535,920;50
+Isole;Sicilia;ME;cap;E07;174;1511745,790;32
+Isole;Sicilia;ME;NonCap;E08;49;87989,960;8
+Isole;Sicilia;ME;cap;E08;2;2757,880;9
+Isole;Sicilia;ME;NonCap;E09;255;389927,480;0
+Isole;Sicilia;ME;cap;E09;88;1029153,160;0
+Nord Ovest;Lombardia;MI;cap;E01;170;36574115,480;4
+Nord Ovest;Lombardia;MI;NonCap;E01;251;18015942,820;5
+Nord Ovest;Lombardia;MI;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;MI;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;MI;cap;E03;491;24886714,300;31
+Nord Ovest;Lombardia;MI;NonCap;E03;1205;7234593,270;16
+Nord Ovest;Lombardia;MI;cap;E04;3;91255,820;0
+Nord Ovest;Lombardia;MI;NonCap;E04;11;95855,700;0
+Nord Ovest;Lombardia;MI;cap;E05;2;789,480;0
+Nord Ovest;Lombardia;MI;NonCap;E05;2;328,230;0
+Nord Ovest;Lombardia;MI;cap;E06;0;0,000;0
+Nord Ovest;Lombardia;MI;NonCap;E06;0;0,000;4
+Nord Ovest;Lombardia;MI;cap;E07;98;774108,860;238
+Nord Ovest;Lombardia;MI;NonCap;E07;232;1218565,630;829
+Nord Ovest;Lombardia;MI;cap;E08;2;137162,970;6
+Nord Ovest;Lombardia;MI;NonCap;E08;46;155853,610;169
+Nord Ovest;Lombardia;MI;cap;E09;77;4607837,930;49
+Nord Ovest;Lombardia;MI;NonCap;E09;506;3589044,670;120
+Nord Ovest;Lombardia;MN;NonCap;E01;84;425121,810;0
+Nord Ovest;Lombardia;MN;cap;E01;12;280188,140;0
+Nord Ovest;Lombardia;MN;NonCap;E02;3;394,640;0
+Nord Ovest;Lombardia;MN;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;MN;NonCap;E03;405;1024207,920;0
+Nord Ovest;Lombardia;MN;cap;E03;49;232132,790;0
+Nord Ovest;Lombardia;MN;NonCap;E04;4;8324,360;0
+Nord Ovest;Lombardia;MN;cap;E04;0;0,000;0
+Nord Ovest;Lombardia;MN;NonCap;E05;9;42042,890;0
+Nord Ovest;Lombardia;MN;cap;E05;3;545,000;0
+Nord Ovest;Lombardia;MN;NonCap;E06;33;4752,890;0
+Nord Ovest;Lombardia;MN;cap;E06;2;200,000;0
+Nord Ovest;Lombardia;MN;NonCap;E07;94;169717,920;378
+Nord Ovest;Lombardia;MN;cap;E07;14;108618,370;29
+Nord Ovest;Lombardia;MN;NonCap;E08;16;66460,000;123
+Nord Ovest;Lombardia;MN;cap;E08;1;14139,000;4
+Nord Ovest;Lombardia;MN;NonCap;E09;441;1871597,360;0
+Nord Ovest;Lombardia;MN;cap;E09;82;510347,200;0
+Nord Est;Emilia-Romagna;MO;cap;E01;19;377506,200;1
+Nord Est;Emilia-Romagna;MO;NonCap;E01;38;198714,920;11
+Nord Est;Emilia-Romagna;MO;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;MO;NonCap;E02;1;61,970;0
+Nord Est;Emilia-Romagna;MO;cap;E03;124;547117,210;9
+Nord Est;Emilia-Romagna;MO;NonCap;E03;298;919419,800;20
+Nord Est;Emilia-Romagna;MO;cap;E04;51;534211,600;0
+Nord Est;Emilia-Romagna;MO;NonCap;E04;9;15276,750;0
+Nord Est;Emilia-Romagna;MO;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;MO;NonCap;E05;2;201,000;0
+Nord Est;Emilia-Romagna;MO;cap;E06;0;0,000;1
+Nord Est;Emilia-Romagna;MO;NonCap;E06;7;1596,830;11
+Nord Est;Emilia-Romagna;MO;cap;E07;31;76861,160;57
+Nord Est;Emilia-Romagna;MO;NonCap;E07;66;153042,760;490
+Nord Est;Emilia-Romagna;MO;cap;E08;1;5178,000;0
+Nord Est;Emilia-Romagna;MO;NonCap;E08;33;68352,120;163
+Nord Est;Emilia-Romagna;MO;cap;E09;156;1302250,060;9
+Nord Est;Emilia-Romagna;MO;NonCap;E09;252;591833,010;24
+Centro;Toscana;MS;cap;E01;4;99583,560;0
+Centro;Toscana;MS;NonCap;E01;44;527285,020;0
+Centro;Toscana;MS;cap;E02;0;0,000;0
+Centro;Toscana;MS;NonCap;E02;0;0,000;0
+Centro;Toscana;MS;cap;E03;45;234097,120;0
+Centro;Toscana;MS;NonCap;E03;122;599345,620;5
+Centro;Toscana;MS;cap;E04;0;0,000;0
+Centro;Toscana;MS;NonCap;E04;0;0,000;0
+Centro;Toscana;MS;cap;E05;0;0,000;0
+Centro;Toscana;MS;NonCap;E05;1;11900,000;0
+Centro;Toscana;MS;cap;E06;0;0,000;0
+Centro;Toscana;MS;NonCap;E06;0;0,000;2
+Centro;Toscana;MS;cap;E07;18;59139,050;42
+Centro;Toscana;MS;NonCap;E07;136;302483,570;369
+Centro;Toscana;MS;cap;E08;1;604,770;9
+Centro;Toscana;MS;NonCap;E08;40;13453,490;166
+Centro;Toscana;MS;cap;E09;14;23083,160;9
+Centro;Toscana;MS;NonCap;E09;38;712357,330;108
+Sud;Basilicata;MT;NonCap;E01;33;119667,950;0
+Sud;Basilicata;MT;cap;E01;12;54844,200;0
+Sud;Basilicata;MT;NonCap;E02;0;0,000;0
+Sud;Basilicata;MT;cap;E02;0;0,000;0
+Sud;Basilicata;MT;NonCap;E03;118;361143,730;0
+Sud;Basilicata;MT;cap;E03;45;98955,500;0
+Sud;Basilicata;MT;NonCap;E04;15;18680,310;0
+Sud;Basilicata;MT;cap;E04;4;7457,840;0
+Sud;Basilicata;MT;NonCap;E05;1;6036,600;0
+Sud;Basilicata;MT;cap;E05;1;8381,340;0
+Sud;Basilicata;MT;NonCap;E06;7;660,000;0
+Sud;Basilicata;MT;cap;E06;0;0,000;0
+Sud;Basilicata;MT;NonCap;E07;110;296205,260;160
+Sud;Basilicata;MT;cap;E07;31;210906,080;33
+Sud;Basilicata;MT;NonCap;E08;13;11565,630;22
+Sud;Basilicata;MT;cap;E08;1;647,020;1
+Sud;Basilicata;MT;NonCap;E09;113;1053823,550;0
+Sud;Basilicata;MT;cap;E09;23;493844,890;0
+Sud;Campania;NA;NonCap;E01;181;4781925,350;4
+Sud;Campania;NA;cap;E01;153;17197984,570;2
+Sud;Campania;NA;NonCap;E02;0;0,000;0
+Sud;Campania;NA;cap;E02;0;0,000;0
+Sud;Campania;NA;NonCap;E03;812;6462236,590;0
+Sud;Campania;NA;cap;E03;311;2722879,140;0
+Sud;Campania;NA;NonCap;E04;12;208192,150;0
+Sud;Campania;NA;cap;E04;1;15000,000;0
+Sud;Campania;NA;NonCap;E05;3;6750,000;0
+Sud;Campania;NA;cap;E05;5;500697,230;0
+Sud;Campania;NA;NonCap;E06;24;18383,000;4
+Sud;Campania;NA;cap;E06;3;20010,160;2
+Sud;Campania;NA;NonCap;E07;293;2875741,860;794
+Sud;Campania;NA;cap;E07;128;2041681,340;490
+Sud;Campania;NA;NonCap;E08;18;54425,350;67
+Sud;Campania;NA;cap;E08;3;14480,000;7
+Sud;Campania;NA;NonCap;E09;187;2377971,530;1
+Sud;Campania;NA;cap;E09;67;3934086,430;1
+Nord Ovest;Piemonte;NO;cap;E01;24;296798,890;0
+Nord Ovest;Piemonte;NO;NonCap;E01;74;440138,580;0
+Nord Ovest;Piemonte;NO;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;NO;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;NO;cap;E03;78;369169,030;0
+Nord Ovest;Piemonte;NO;NonCap;E03;259;868230,850;0
+Nord Ovest;Piemonte;NO;cap;E04;0;0,000;0
+Nord Ovest;Piemonte;NO;NonCap;E04;3;4969,680;0
+Nord Ovest;Piemonte;NO;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;NO;NonCap;E05;1;42246,170;0
+Nord Ovest;Piemonte;NO;cap;E06;0;0,000;0
+Nord Ovest;Piemonte;NO;NonCap;E06;2;4539,670;0
+Nord Ovest;Piemonte;NO;cap;E07;12;66419,170;56
+Nord Ovest;Piemonte;NO;NonCap;E07;38;523296,360;529
+Nord Ovest;Piemonte;NO;cap;E08;1;2520,000;0
+Nord Ovest;Piemonte;NO;NonCap;E08;14;15551,260;1
+Nord Ovest;Piemonte;NO;cap;E09;23;130495,510;0
+Nord Ovest;Piemonte;NO;NonCap;E09;258;925136,610;0
+Isole;Sardegna;NU;NonCap;E01;123;326656,420;0
+Isole;Sardegna;NU;cap;E01;8;84016,500;0
+Isole;Sardegna;NU;NonCap;E02;7;1878,000;0
+Isole;Sardegna;NU;cap;E02;0;0,000;0
+Isole;Sardegna;NU;NonCap;E03;305;917669,100;0
+Isole;Sardegna;NU;cap;E03;23;159531,240;0
+Isole;Sardegna;NU;NonCap;E04;9;36734,710;0
+Isole;Sardegna;NU;cap;E04;1;1452,000;0
+Isole;Sardegna;NU;NonCap;E05;0;0,000;0
+Isole;Sardegna;NU;cap;E05;0;0,000;0
+Isole;Sardegna;NU;NonCap;E06;7;7701,000;0
+Isole;Sardegna;NU;cap;E06;0;0,000;0
+Isole;Sardegna;NU;NonCap;E07;95;311211,490;423
+Isole;Sardegna;NU;cap;E07;10;62066,980;11
+Isole;Sardegna;NU;NonCap;E08;36;128095,660;15
+Isole;Sardegna;NU;cap;E08;0;0,000;1
+Isole;Sardegna;NU;NonCap;E09;244;616180,750;0
+Isole;Sardegna;NU;cap;E09;6;216951,560;0
+Isole;Sardegna;OR;NonCap;E01;20;64104,820;0
+Isole;Sardegna;OR;cap;E01;25;238050,180;0
+Isole;Sardegna;OR;NonCap;E02;0;0,000;0
+Isole;Sardegna;OR;cap;E02;0;0,000;0
+Isole;Sardegna;OR;NonCap;E03;198;472444,490;0
+Isole;Sardegna;OR;cap;E03;25;73877,580;0
+Isole;Sardegna;OR;NonCap;E04;9;21184,980;0
+Isole;Sardegna;OR;cap;E04;0;0,000;0
+Isole;Sardegna;OR;NonCap;E05;0;0,000;0
+Isole;Sardegna;OR;cap;E05;0;0,000;0
+Isole;Sardegna;OR;NonCap;E06;4;31690,120;0
+Isole;Sardegna;OR;cap;E06;2;14961,000;0
+Isole;Sardegna;OR;NonCap;E07;140;969562,820;164
+Isole;Sardegna;OR;cap;E07;8;81641,350;27
+Isole;Sardegna;OR;NonCap;E08;31;17472,500;2
+Isole;Sardegna;OR;cap;E08;5;5,000;0
+Isole;Sardegna;OR;NonCap;E09;282;778181,630;0
+Isole;Sardegna;OR;cap;E09;13;117762,000;0
+Isole;Sicilia;PA;NonCap;E01;63;8912611,110;0
+Isole;Sicilia;PA;cap;E01;24;984996,820;0
+Isole;Sicilia;PA;NonCap;E02;0;0,000;0
+Isole;Sicilia;PA;cap;E02;4;15684,000;0
+Isole;Sicilia;PA;NonCap;E03;290;1063137,330;0
+Isole;Sicilia;PA;cap;E03;276;871362,470;0
+Isole;Sicilia;PA;NonCap;E04;21;39192,420;0
+Isole;Sicilia;PA;cap;E04;2;7566,100;0
+Isole;Sicilia;PA;NonCap;E05;1;740,000;0
+Isole;Sicilia;PA;cap;E05;4;849,000;0
+Isole;Sicilia;PA;NonCap;E06;12;3095,000;1
+Isole;Sicilia;PA;cap;E06;2;1000,000;2
+Isole;Sicilia;PA;NonCap;E07;144;739425,750;676
+Isole;Sicilia;PA;cap;E07;53;920441,970;256
+Isole;Sicilia;PA;NonCap;E08;10;17030,080;47
+Isole;Sicilia;PA;cap;E08;0;0,000;6
+Isole;Sicilia;PA;NonCap;E09;423;1985090,160;0
+Isole;Sicilia;PA;cap;E09;190;1434388,470;0
+Nord Est;Emilia-Romagna;PC;cap;E01;18;245162,350;0
+Nord Est;Emilia-Romagna;PC;NonCap;E01;31;135987,820;0
+Nord Est;Emilia-Romagna;PC;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;PC;NonCap;E02;2;18104,520;0
+Nord Est;Emilia-Romagna;PC;cap;E03;105;505175,450;0
+Nord Est;Emilia-Romagna;PC;NonCap;E03;258;638737,190;0
+Nord Est;Emilia-Romagna;PC;cap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;PC;NonCap;E04;1;826,330;0
+Nord Est;Emilia-Romagna;PC;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;PC;NonCap;E05;1;0,520;0
+Nord Est;Emilia-Romagna;PC;cap;E06;1;87,800;0
+Nord Est;Emilia-Romagna;PC;NonCap;E06;2;52,170;0
+Nord Est;Emilia-Romagna;PC;cap;E07;33;34999,630;43
+Nord Est;Emilia-Romagna;PC;NonCap;E07;29;40368,350;545
+Nord Est;Emilia-Romagna;PC;cap;E08;1;6294,000;0
+Nord Est;Emilia-Romagna;PC;NonCap;E08;5;3793,670;1
+Nord Est;Emilia-Romagna;PC;cap;E09;91;242929,740;0
+Nord Est;Emilia-Romagna;PC;NonCap;E09;175;293735,090;0
+Nord Est;Veneto;PD;NonCap;E01;61;506108,720;0
+Nord Est;Veneto;PD;cap;E01;27;870655,820;0
+Nord Est;Veneto;PD;NonCap;E02;0;0,000;0
+Nord Est;Veneto;PD;cap;E02;0;0,000;0
+Nord Est;Veneto;PD;NonCap;E03;429;1628927,940;0
+Nord Est;Veneto;PD;cap;E03;121;795517,630;0
+Nord Est;Veneto;PD;NonCap;E04;6;15972,360;0
+Nord Est;Veneto;PD;cap;E04;0;0,000;0
+Nord Est;Veneto;PD;NonCap;E05;2;37576,440;0
+Nord Est;Veneto;PD;cap;E05;4;18365,000;0
+Nord Est;Veneto;PD;NonCap;E06;4;3134,080;0
+Nord Est;Veneto;PD;cap;E06;1;650,000;0
+Nord Est;Veneto;PD;NonCap;E07;31;288997,130;434
+Nord Est;Veneto;PD;cap;E07;22;481303,930;91
+Nord Est;Veneto;PD;NonCap;E08;11;25814,720;132
+Nord Est;Veneto;PD;cap;E08;1;38700,000;19
+Nord Est;Veneto;PD;NonCap;E09;156;719745,640;0
+Nord Est;Veneto;PD;cap;E09;26;321975,220;0
+Sud;Abruzzo;PE;NonCap;E01;35;150378,270;0
+Sud;Abruzzo;PE;cap;E01;13;1734198,500;0
+Sud;Abruzzo;PE;NonCap;E02;1;1190,000;0
+Sud;Abruzzo;PE;cap;E02;0;0,000;0
+Sud;Abruzzo;PE;NonCap;E03;385;792676,960;0
+Sud;Abruzzo;PE;cap;E03;63;323042,220;0
+Sud;Abruzzo;PE;NonCap;E04;1;3368,000;0
+Sud;Abruzzo;PE;cap;E04;1;3171,000;0
+Sud;Abruzzo;PE;NonCap;E05;0;0,000;0
+Sud;Abruzzo;PE;cap;E05;0;0,000;0
+Sud;Abruzzo;PE;NonCap;E06;3;1366,460;0
+Sud;Abruzzo;PE;cap;E06;0;0,000;0
+Sud;Abruzzo;PE;NonCap;E07;59;148992,150;242
+Sud;Abruzzo;PE;cap;E07;32;188588,680;18
+Sud;Abruzzo;PE;NonCap;E08;2;52,650;4
+Sud;Abruzzo;PE;cap;E08;0;0,000;1
+Sud;Abruzzo;PE;NonCap;E09;37;82591,460;0
+Sud;Abruzzo;PE;cap;E09;5;172448,680;0
+Centro;Umbria;PG;NonCap;E01;107;630097,650;6
+Centro;Umbria;PG;cap;E01;21;254054,900;1
+Centro;Umbria;PG;NonCap;E02;0;0,000;3
+Centro;Umbria;PG;cap;E02;0;0,000;0
+Centro;Umbria;PG;NonCap;E03;665;2161454,160;287
+Centro;Umbria;PG;cap;E03;165;935586,420;23
+Centro;Umbria;PG;NonCap;E04;1;36,000;2
+Centro;Umbria;PG;cap;E04;0;0,000;0
+Centro;Umbria;PG;NonCap;E05;7;17469,510;0
+Centro;Umbria;PG;cap;E05;1;180,000;1
+Centro;Umbria;PG;NonCap;E06;3;898,790;47
+Centro;Umbria;PG;cap;E06;1;930,000;3
+Centro;Umbria;PG;NonCap;E07;335;1338531,540;1618
+Centro;Umbria;PG;cap;E07;45;501202,350;195
+Centro;Umbria;PG;NonCap;E08;13;14915,910;273
+Centro;Umbria;PG;cap;E08;0;0,000;22
+Centro;Umbria;PG;NonCap;E09;297;544180,920;359
+Centro;Umbria;PG;cap;E09;43;169096,680;71
+Centro;Toscana;PI;NonCap;E01;37;106865,380;0
+Centro;Toscana;PI;cap;E01;40;1666853,070;0
+Centro;Toscana;PI;NonCap;E02;0;0,000;0
+Centro;Toscana;PI;cap;E02;0;0,000;0
+Centro;Toscana;PI;NonCap;E03;258;1031921,960;0
+Centro;Toscana;PI;cap;E03;83;283783,020;0
+Centro;Toscana;PI;NonCap;E04;5;4023,210;0
+Centro;Toscana;PI;cap;E04;1;26,880;0
+Centro;Toscana;PI;NonCap;E05;1;17,900;0
+Centro;Toscana;PI;cap;E05;1;1,000;0
+Centro;Toscana;PI;NonCap;E06;15;5933,300;0
+Centro;Toscana;PI;cap;E06;1;54,000;0
+Centro;Toscana;PI;NonCap;E07;102;329027,100;455
+Centro;Toscana;PI;cap;E07;5;31893,000;79
+Centro;Toscana;PI;NonCap;E08;9;355,770;52
+Centro;Toscana;PI;cap;E08;0;0,000;3
+Centro;Toscana;PI;NonCap;E09;277;330499,440;0
+Centro;Toscana;PI;cap;E09;241;139380,800;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E01;3;286232,000;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E01;26;104380,780;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E03;28;119154,110;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E03;208;525087,390;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E04;1;6197,490;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E04;2;1348,510;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E05;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E05;1;765,000;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E06;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E06;5;1016,190;0
+Nord Est;Friuli- Venezia Giulia;PN;cap;E07;17;115269,260;13
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E07;50;141373,250;329
+Nord Est;Friuli- Venezia Giulia;PN;cap;E08;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E08;8;5068,470;1
+Nord Est;Friuli- Venezia Giulia;PN;cap;E09;18;144950,110;0
+Nord Est;Friuli- Venezia Giulia;PN;NonCap;E09;140;303986,290;0
+Centro;Toscana;PO;NonCap;E01;6;42000,000;0
+Centro;Toscana;PO;cap;E01;12;396090,500;0
+Centro;Toscana;PO;NonCap;E02;0;0,000;0
+Centro;Toscana;PO;cap;E02;0;0,000;0
+Centro;Toscana;PO;NonCap;E03;21;114913,930;0
+Centro;Toscana;PO;cap;E03;89;1020919,800;0
+Centro;Toscana;PO;NonCap;E04;0;0,000;0
+Centro;Toscana;PO;cap;E04;0;0,000;0
+Centro;Toscana;PO;NonCap;E05;0;0,000;0
+Centro;Toscana;PO;cap;E05;0;0,000;0
+Centro;Toscana;PO;NonCap;E06;2;310,000;0
+Centro;Toscana;PO;cap;E06;0;0,000;0
+Centro;Toscana;PO;NonCap;E07;10;38212,890;10
+Centro;Toscana;PO;cap;E07;26;165624,920;16
+Centro;Toscana;PO;NonCap;E08;0;0,000;0
+Centro;Toscana;PO;cap;E08;0;0,000;0
+Centro;Toscana;PO;NonCap;E09;31;30354,480;14
+Centro;Toscana;PO;cap;E09;83;166928,790;1
+Nord Est;Emilia-Romagna;PR;cap;E01;11;396736,970;0
+Nord Est;Emilia-Romagna;PR;NonCap;E01;48;478795,090;0
+Nord Est;Emilia-Romagna;PR;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;PR;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;PR;cap;E03;138;802166,060;0
+Nord Est;Emilia-Romagna;PR;NonCap;E03;206;573528,870;0
+Nord Est;Emilia-Romagna;PR;cap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;PR;NonCap;E04;2;2788,870;0
+Nord Est;Emilia-Romagna;PR;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;PR;NonCap;E05;3;30,000;0
+Nord Est;Emilia-Romagna;PR;cap;E06;2;20,000;0
+Nord Est;Emilia-Romagna;PR;NonCap;E06;3;10,020;0
+Nord Est;Emilia-Romagna;PR;cap;E07;24;21340,480;95
+Nord Est;Emilia-Romagna;PR;NonCap;E07;77;34614,790;536
+Nord Est;Emilia-Romagna;PR;cap;E08;2;28717,000;8
+Nord Est;Emilia-Romagna;PR;NonCap;E08;21;3162,490;144
+Nord Est;Emilia-Romagna;PR;cap;E09;310;106303,330;1
+Nord Est;Emilia-Romagna;PR;NonCap;E09;377;124416,620;0
+Centro;Marche;PS;NonCap;E01;30;84218,770;0
+Centro;Marche;PS;cap;E01;8;70800,860;0
+Centro;Marche;PS;NonCap;E02;1;43,950;0
+Centro;Marche;PS;cap;E02;0;0,000;0
+Centro;Marche;PS;NonCap;E03;446;1089909,060;0
+Centro;Marche;PS;cap;E03;73;287871,100;0
+Centro;Marche;PS;NonCap;E04;10;12016,810;0
+Centro;Marche;PS;cap;E04;3;7887,000;0
+Centro;Marche;PS;NonCap;E05;2;441,000;0
+Centro;Marche;PS;cap;E05;0;0,000;0
+Centro;Marche;PS;NonCap;E06;26;13036,800;0
+Centro;Marche;PS;cap;E06;3;3362,600;0
+Centro;Marche;PS;NonCap;E07;311;725879,830;442
+Centro;Marche;PS;cap;E07;48;240817,360;21
+Centro;Marche;PS;NonCap;E08;35;49475,000;38
+Centro;Marche;PS;cap;E08;1;3822,000;6
+Centro;Marche;PS;NonCap;E09;230;281243,280;0
+Centro;Marche;PS;cap;E09;43;48001,580;0
+Centro;Toscana;PT;cap;E01;27;209258,660;0
+Centro;Toscana;PT;NonCap;E01;32;233375,870;0
+Centro;Toscana;PT;cap;E02;0;0,000;0
+Centro;Toscana;PT;NonCap;E02;0;0,000;0
+Centro;Toscana;PT;cap;E03;81;197980,850;0
+Centro;Toscana;PT;NonCap;E03;184;326511,090;0
+Centro;Toscana;PT;cap;E04;0;0,000;0
+Centro;Toscana;PT;NonCap;E04;1;30,990;0
+Centro;Toscana;PT;cap;E05;2;14289,000;0
+Centro;Toscana;PT;NonCap;E05;0;0,000;0
+Centro;Toscana;PT;cap;E06;0;0,000;0
+Centro;Toscana;PT;NonCap;E06;6;100,080;0
+Centro;Toscana;PT;cap;E07;21;47463,100;92
+Centro;Toscana;PT;NonCap;E07;101;126373,850;150
+Centro;Toscana;PT;cap;E08;3;4312,500;3
+Centro;Toscana;PT;NonCap;E08;34;7479,500;8
+Centro;Toscana;PT;cap;E09;125;330024,970;0
+Centro;Toscana;PT;NonCap;E09;384;251737,560;0
+Nord Ovest;Lombardia;PV;NonCap;E01;74;493404,790;0
+Nord Ovest;Lombardia;PV;cap;E01;9;132783,780;0
+Nord Ovest;Lombardia;PV;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;PV;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;PV;NonCap;E03;471;1208626,550;0
+Nord Ovest;Lombardia;PV;cap;E03;57;244763,110;0
+Nord Ovest;Lombardia;PV;NonCap;E04;4;1471,570;0
+Nord Ovest;Lombardia;PV;cap;E04;0;0,000;0
+Nord Ovest;Lombardia;PV;NonCap;E05;0;0,000;0
+Nord Ovest;Lombardia;PV;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;PV;NonCap;E06;17;6940,100;0
+Nord Ovest;Lombardia;PV;cap;E06;2;1680,800;0
+Nord Ovest;Lombardia;PV;NonCap;E07;99;727741,160;137
+Nord Ovest;Lombardia;PV;cap;E07;14;145211,180;21
+Nord Ovest;Lombardia;PV;NonCap;E08;10;18125,530;9
+Nord Ovest;Lombardia;PV;cap;E08;1;1,000;2
+Nord Ovest;Lombardia;PV;NonCap;E09;85;107859,540;3
+Nord Ovest;Lombardia;PV;cap;E09;1;2969,630;0
+Sud;Basilicata;PZ;NonCap;E01;42;180583,000;31
+Sud;Basilicata;PZ;cap;E01;7;65971,250;2
+Sud;Basilicata;PZ;NonCap;E02;0;0,000;0
+Sud;Basilicata;PZ;cap;E02;0;0,000;0
+Sud;Basilicata;PZ;NonCap;E03;323;743775,120;27
+Sud;Basilicata;PZ;cap;E03;25;245658,050;1
+Sud;Basilicata;PZ;NonCap;E04;2;3374,000;0
+Sud;Basilicata;PZ;cap;E04;1;3038,490;0
+Sud;Basilicata;PZ;NonCap;E05;0;0,000;0
+Sud;Basilicata;PZ;cap;E05;0;0,000;0
+Sud;Basilicata;PZ;NonCap;E06;2;280,000;8
+Sud;Basilicata;PZ;cap;E06;0;0,000;0
+Sud;Basilicata;PZ;NonCap;E07;128;275805,990;538
+Sud;Basilicata;PZ;cap;E07;14;79018,990;31
+Sud;Basilicata;PZ;NonCap;E08;13;11793,380;6
+Sud;Basilicata;PZ;cap;E08;0;0,000;0
+Sud;Basilicata;PZ;NonCap;E09;181;623299,200;16
+Sud;Basilicata;PZ;cap;E09;23;280029,060;0
+Nord Est;Emilia-Romagna;RA;NonCap;E01;49;250353,650;0
+Nord Est;Emilia-Romagna;RA;cap;E01;99;6824074,180;0
+Nord Est;Emilia-Romagna;RA;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;RA;cap;E02;1;1500,000;0
+Nord Est;Emilia-Romagna;RA;NonCap;E03;174;501171,330;0
+Nord Est;Emilia-Romagna;RA;cap;E03;79;243779,100;0
+Nord Est;Emilia-Romagna;RA;NonCap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;RA;cap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;RA;NonCap;E05;6;6207,000;0
+Nord Est;Emilia-Romagna;RA;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;RA;NonCap;E06;12;11987,790;0
+Nord Est;Emilia-Romagna;RA;cap;E06;2;3055,000;0
+Nord Est;Emilia-Romagna;RA;NonCap;E07;65;287415,990;243
+Nord Est;Emilia-Romagna;RA;cap;E07;21;93304,440;81
+Nord Est;Emilia-Romagna;RA;NonCap;E08;5;3373,760;5
+Nord Est;Emilia-Romagna;RA;cap;E08;21;19713,170;0
+Nord Est;Emilia-Romagna;RA;NonCap;E09;272;968012,480;0
+Nord Est;Emilia-Romagna;RA;cap;E09;143;1605843,080;0
+Sud;Calabria;RC;NonCap;E01;65;2697683,410;1
+Sud;Calabria;RC;cap;E01;20;342858,850;0
+Sud;Calabria;RC;NonCap;E02;0;0,000;0
+Sud;Calabria;RC;cap;E02;0;0,000;0
+Sud;Calabria;RC;NonCap;E03;235;930186,350;0
+Sud;Calabria;RC;cap;E03;79;334776,440;0
+Sud;Calabria;RC;NonCap;E04;8;10895,460;0
+Sud;Calabria;RC;cap;E04;3;10293,450;0
+Sud;Calabria;RC;NonCap;E05;5;622385,130;0
+Sud;Calabria;RC;cap;E05;3;80747,000;0
+Sud;Calabria;RC;NonCap;E06;25;34934,200;1
+Sud;Calabria;RC;cap;E06;1;108,000;0
+Sud;Calabria;RC;NonCap;E07;88;346258,320;412
+Sud;Calabria;RC;cap;E07;34;172249,780;103
+Sud;Calabria;RC;NonCap;E08;4;11117,100;94
+Sud;Calabria;RC;cap;E08;0;0,000;18
+Sud;Calabria;RC;NonCap;E09;102;236868,740;0
+Sud;Calabria;RC;cap;E09;26;95059,830;1
+Nord Est;Emilia-Romagna;RE;NonCap;E01;42;158830,870;0
+Nord Est;Emilia-Romagna;RE;cap;E01;12;1301131,010;0
+Nord Est;Emilia-Romagna;RE;NonCap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;RE;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;RE;NonCap;E03;287;768341,540;0
+Nord Est;Emilia-Romagna;RE;cap;E03;105;823872,530;0
+Nord Est;Emilia-Romagna;RE;NonCap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;RE;cap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;RE;NonCap;E05;1;376,000;0
+Nord Est;Emilia-Romagna;RE;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;RE;NonCap;E06;17;3508,440;0
+Nord Est;Emilia-Romagna;RE;cap;E06;1;49,000;0
+Nord Est;Emilia-Romagna;RE;NonCap;E07;31;44406,060;396
+Nord Est;Emilia-Romagna;RE;cap;E07;12;21728,910;71
+Nord Est;Emilia-Romagna;RE;NonCap;E08;16;678,390;132
+Nord Est;Emilia-Romagna;RE;cap;E08;5;1086,090;2
+Nord Est;Emilia-Romagna;RE;NonCap;E09;426;331740,860;0
+Nord Est;Emilia-Romagna;RE;cap;E09;46;211430,570;0
+Isole;Sicilia;RG;NonCap;E01;29;1068558,830;0
+Isole;Sicilia;RG;cap;E01;8;38835,730;0
+Isole;Sicilia;RG;NonCap;E02;3;168,130;0
+Isole;Sicilia;RG;cap;E02;0;0,000;0
+Isole;Sicilia;RG;NonCap;E03;177;356120,990;0
+Isole;Sicilia;RG;cap;E03;60;164418,810;0
+Isole;Sicilia;RG;NonCap;E04;4;7349,620;0
+Isole;Sicilia;RG;cap;E04;0;0,000;0
+Isole;Sicilia;RG;NonCap;E05;0;0,000;0
+Isole;Sicilia;RG;cap;E05;0;0,000;0
+Isole;Sicilia;RG;NonCap;E06;4;4842,200;0
+Isole;Sicilia;RG;cap;E06;3;37,000;0
+Isole;Sicilia;RG;NonCap;E07;80;258843,270;116
+Isole;Sicilia;RG;cap;E07;45;117045,090;29
+Isole;Sicilia;RG;NonCap;E08;0;0,000;0
+Isole;Sicilia;RG;cap;E08;0;0,000;0
+Isole;Sicilia;RG;NonCap;E09;21;68940,490;0
+Isole;Sicilia;RG;cap;E09;12;95889,380;0
+Centro;Lazio;RI;cap;E01;10;18283,690;0
+Centro;Lazio;RI;NonCap;E01;27;142779,900;0
+Centro;Lazio;RI;cap;E02;0;0,000;0
+Centro;Lazio;RI;NonCap;E02;0;0,000;0
+Centro;Lazio;RI;cap;E03;42;124681,780;0
+Centro;Lazio;RI;NonCap;E03;149;307089,870;1
+Centro;Lazio;RI;cap;E04;0;0,000;0
+Centro;Lazio;RI;NonCap;E04;2;2195,600;0
+Centro;Lazio;RI;cap;E05;0;0,000;0
+Centro;Lazio;RI;NonCap;E05;1;384,000;0
+Centro;Lazio;RI;cap;E06;0;0,000;0
+Centro;Lazio;RI;NonCap;E06;13;9972,600;0
+Centro;Lazio;RI;cap;E07;9;24628,900;68
+Centro;Lazio;RI;NonCap;E07;58;98715,080;640
+Centro;Lazio;RI;cap;E08;2;2117,240;10
+Centro;Lazio;RI;NonCap;E08;23;69417,120;173
+Centro;Lazio;RI;cap;E09;19;63195,010;7
+Centro;Lazio;RI;NonCap;E09;98;194451,540;157
+Centro;Lazio;RM;cap;E01;212;24471092,110;8
+Centro;Lazio;RM;NonCap;E01;126;59936333,740;1
+Centro;Lazio;RM;cap;E02;0;0,000;0
+Centro;Lazio;RM;NonCap;E02;2;917,590;0
+Centro;Lazio;RM;cap;E03;1133;9800557,870;24
+Centro;Lazio;RM;NonCap;E03;763;5290709,590;0
+Centro;Lazio;RM;cap;E04;6;246987,150;1
+Centro;Lazio;RM;NonCap;E04;4;4497,850;1
+Centro;Lazio;RM;cap;E05;1;3,240;0
+Centro;Lazio;RM;NonCap;E05;2;6300,000;0
+Centro;Lazio;RM;cap;E06;0;0,000;1
+Centro;Lazio;RM;NonCap;E06;13;30643,400;0
+Centro;Lazio;RM;cap;E07;118;1722366,340;584
+Centro;Lazio;RM;NonCap;E07;133;639456,946;708
+Centro;Lazio;RM;cap;E08;2;3909,000;12
+Centro;Lazio;RM;NonCap;E08;23;132968,580;120
+Centro;Lazio;RM;cap;E09;140;9819522,280;8
+Centro;Lazio;RM;NonCap;E09;426;1795752,040;1
+Nord Est;Emilia-Romagna;RN;NonCap;E01;18;101656,520;0
+Nord Est;Emilia-Romagna;RN;cap;E01;17;787976,130;0
+Nord Est;Emilia-Romagna;RN;NonCap;E02;1;1,000;0
+Nord Est;Emilia-Romagna;RN;cap;E02;0;0,000;0
+Nord Est;Emilia-Romagna;RN;NonCap;E03;190;341914,100;0
+Nord Est;Emilia-Romagna;RN;cap;E03;79;255986,010;0
+Nord Est;Emilia-Romagna;RN;NonCap;E04;3;807,210;0
+Nord Est;Emilia-Romagna;RN;cap;E04;0;0,000;0
+Nord Est;Emilia-Romagna;RN;NonCap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;RN;cap;E05;0;0,000;0
+Nord Est;Emilia-Romagna;RN;NonCap;E06;20;7331,600;0
+Nord Est;Emilia-Romagna;RN;cap;E06;1;1230,000;0
+Nord Est;Emilia-Romagna;RN;NonCap;E07;201;320016,160;113
+Nord Est;Emilia-Romagna;RN;cap;E07;60;235527,870;24
+Nord Est;Emilia-Romagna;RN;NonCap;E08;46;237365,530;23
+Nord Est;Emilia-Romagna;RN;cap;E08;15;41257,030;3
+Nord Est;Emilia-Romagna;RN;NonCap;E09;213;409529,490;0
+Nord Est;Emilia-Romagna;RN;cap;E09;93;269381,830;0
+Nord Est;Veneto;RO;NonCap;E01;35;307396,540;0
+Nord Est;Veneto;RO;cap;E01;11;327197,150;0
+Nord Est;Veneto;RO;NonCap;E02;2;9203,260;0
+Nord Est;Veneto;RO;cap;E02;0;0,000;0
+Nord Est;Veneto;RO;NonCap;E03;274;972183,390;0
+Nord Est;Veneto;RO;cap;E03;45;230289,350;0
+Nord Est;Veneto;RO;NonCap;E04;4;14739,960;0
+Nord Est;Veneto;RO;cap;E04;0;0,000;0
+Nord Est;Veneto;RO;NonCap;E05;1;103,530;0
+Nord Est;Veneto;RO;cap;E05;0;0,000;0
+Nord Est;Veneto;RO;NonCap;E06;6;3589,000;0
+Nord Est;Veneto;RO;cap;E06;1;1350,000;0
+Nord Est;Veneto;RO;NonCap;E07;20;67518,380;209
+Nord Est;Veneto;RO;cap;E07;3;14617,850;25
+Nord Est;Veneto;RO;NonCap;E08;1;332,700;3
+Nord Est;Veneto;RO;cap;E08;2;1810,320;1
+Nord Est;Veneto;RO;NonCap;E09;205;592471,000;0
+Nord Est;Veneto;RO;cap;E09;26;123742,510;0
+Sud;Campania;SA;cap;E01;30;739432,260;0
+Sud;Campania;SA;NonCap;E01;210;1809344,890;0
+Sud;Campania;SA;cap;E02;0;0,000;0
+Sud;Campania;SA;NonCap;E02;2;2616,890;0
+Sud;Campania;SA;cap;E03;55;454151,410;2
+Sud;Campania;SA;NonCap;E03;762;4168007,110;0
+Sud;Campania;SA;cap;E04;0;0,000;0
+Sud;Campania;SA;NonCap;E04;10;23548,420;0
+Sud;Campania;SA;cap;E05;0;0,000;0
+Sud;Campania;SA;NonCap;E05;2;44580,000;0
+Sud;Campania;SA;cap;E06;1;24,630;0
+Sud;Campania;SA;NonCap;E06;23;3533,710;0
+Sud;Campania;SA;cap;E07;42;495974,160;61
+Sud;Campania;SA;NonCap;E07;301;2725346,060;1208
+Sud;Campania;SA;cap;E08;0;0,000;1
+Sud;Campania;SA;NonCap;E08;50;266106,580;165
+Sud;Campania;SA;cap;E09;13;63202,270;11
+Sud;Campania;SA;NonCap;E09;518;2306370,260;7
+Centro;Toscana;SI;NonCap;E01;78;488266,220;0
+Centro;Toscana;SI;cap;E01;11;45509,650;0
+Centro;Toscana;SI;NonCap;E02;0;0,000;0
+Centro;Toscana;SI;cap;E02;0;0,000;0
+Centro;Toscana;SI;NonCap;E03;371;637871,570;0
+Centro;Toscana;SI;cap;E03;102;1281423,170;0
+Centro;Toscana;SI;NonCap;E04;6;7102,880;0
+Centro;Toscana;SI;cap;E04;1;300,000;0
+Centro;Toscana;SI;NonCap;E05;5;23698,500;0
+Centro;Toscana;SI;cap;E05;0;0,000;0
+Centro;Toscana;SI;NonCap;E06;13;1210,270;0
+Centro;Toscana;SI;cap;E06;0;0,000;0
+Centro;Toscana;SI;NonCap;E07;226;1125313,620;397
+Centro;Toscana;SI;cap;E07;53;678664,440;61
+Centro;Toscana;SI;NonCap;E08;242;71970,440;16
+Centro;Toscana;SI;cap;E08;19;8765,890;1
+Centro;Toscana;SI;NonCap;E09;466;1089947,090;0
+Centro;Toscana;SI;cap;E09;70;500525,450;0
+Nord Ovest;Lombardia;SO;NonCap;E01;57;138036,080;0
+Nord Ovest;Lombardia;SO;cap;E01;3;84039,120;0
+Nord Ovest;Lombardia;SO;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;SO;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;SO;NonCap;E03;129;268688,970;0
+Nord Ovest;Lombardia;SO;cap;E03;8;35979,560;0
+Nord Ovest;Lombardia;SO;NonCap;E04;0;0,000;0
+Nord Ovest;Lombardia;SO;cap;E04;0;0,000;0
+Nord Ovest;Lombardia;SO;NonCap;E05;3;196,500;0
+Nord Ovest;Lombardia;SO;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;SO;NonCap;E06;1;862,000;0
+Nord Ovest;Lombardia;SO;cap;E06;1;1,000;0
+Nord Ovest;Lombardia;SO;NonCap;E07;56;18942,010;857
+Nord Ovest;Lombardia;SO;cap;E07;6;6394,550;23
+Nord Ovest;Lombardia;SO;NonCap;E08;16;14899,000;82
+Nord Ovest;Lombardia;SO;cap;E08;1;201,420;1
+Nord Ovest;Lombardia;SO;NonCap;E09;526;439546,630;0
+Nord Ovest;Lombardia;SO;cap;E09;38;521049,350;0
+Nord Ovest;Liguria;SP;NonCap;E01;38;300790,530;0
+Nord Ovest;Liguria;SP;cap;E01;23;2169245,310;0
+Nord Ovest;Liguria;SP;NonCap;E02;0;0,000;0
+Nord Ovest;Liguria;SP;cap;E02;0;0,000;0
+Nord Ovest;Liguria;SP;NonCap;E03;140;500570,090;0
+Nord Ovest;Liguria;SP;cap;E03;49;139974,630;0
+Nord Ovest;Liguria;SP;NonCap;E04;1;45,450;0
+Nord Ovest;Liguria;SP;cap;E04;2;60615,000;0
+Nord Ovest;Liguria;SP;NonCap;E05;2;93693,110;0
+Nord Ovest;Liguria;SP;cap;E05;2;18167,000;0
+Nord Ovest;Liguria;SP;NonCap;E06;6;3006,710;0
+Nord Ovest;Liguria;SP;cap;E06;4;2319,780;0
+Nord Ovest;Liguria;SP;NonCap;E07;52;2110885,560;268
+Nord Ovest;Liguria;SP;cap;E07;22;132693,510;49
+Nord Ovest;Liguria;SP;NonCap;E08;28;702,970;45
+Nord Ovest;Liguria;SP;cap;E08;2;2,000;5
+Nord Ovest;Liguria;SP;NonCap;E09;107;104044,190;0
+Nord Ovest;Liguria;SP;cap;E09;96;291329,550;0
+Isole;Sicilia;SR;cap;E01;5;151049,380;0
+Isole;Sicilia;SR;NonCap;E01;17;1025155,460;0
+Isole;Sicilia;SR;cap;E02;0;0,000;0
+Isole;Sicilia;SR;NonCap;E02;0;0,000;0
+Isole;Sicilia;SR;cap;E03;71;431207,590;0
+Isole;Sicilia;SR;NonCap;E03;164;1483762,450;0
+Isole;Sicilia;SR;cap;E04;0;0,000;0
+Isole;Sicilia;SR;NonCap;E04;4;17914,000;0
+Isole;Sicilia;SR;cap;E05;2;37168,430;0
+Isole;Sicilia;SR;NonCap;E05;3;432,000;0
+Isole;Sicilia;SR;cap;E06;7;8570,710;0
+Isole;Sicilia;SR;NonCap;E06;17;36885,160;0
+Isole;Sicilia;SR;cap;E07;17;371400,340;38
+Isole;Sicilia;SR;NonCap;E07;65;338385,320;171
+Isole;Sicilia;SR;cap;E08;1;70022,620;2
+Isole;Sicilia;SR;NonCap;E08;10;25935,240;5
+Isole;Sicilia;SR;cap;E09;25;1671028,690;0
+Isole;Sicilia;SR;NonCap;E09;58;203257,070;0
+Isole;Sardegna;SS;cap;E01;6;141560,460;6
+Isole;Sardegna;SS;NonCap;E01;110;3283268,500;3
+Isole;Sardegna;SS;cap;E02;0;0,000;0
+Isole;Sardegna;SS;NonCap;E02;0;0,000;0
+Isole;Sardegna;SS;cap;E03;62;193320,960;2
+Isole;Sardegna;SS;NonCap;E03;306;1072684,380;19
+Isole;Sardegna;SS;cap;E04;1;4974,000;0
+Isole;Sardegna;SS;NonCap;E04;12;36992,940;3
+Isole;Sardegna;SS;cap;E05;6;258,010;0
+Isole;Sardegna;SS;NonCap;E05;9;272217,250;21
+Isole;Sardegna;SS;cap;E06;0;0,000;0
+Isole;Sardegna;SS;NonCap;E06;2;1092,750;3
+Isole;Sardegna;SS;cap;E07;20;164070,820;39
+Isole;Sardegna;SS;NonCap;E07;124;352889,110;315
+Isole;Sardegna;SS;cap;E08;1;4588,800;0
+Isole;Sardegna;SS;NonCap;E08;18;32274,310;37
+Isole;Sardegna;SS;cap;E09;20;222359,310;14
+Isole;Sardegna;SS;NonCap;E09;265;556063,400;68
+Nord Ovest;Liguria;SV;cap;E01;43;2090769,420;0
+Nord Ovest;Liguria;SV;NonCap;E01;98;1541874,000;1
+Nord Ovest;Liguria;SV;cap;E02;0;0,000;0
+Nord Ovest;Liguria;SV;NonCap;E02;0;0,000;0
+Nord Ovest;Liguria;SV;cap;E03;59;291637,850;0
+Nord Ovest;Liguria;SV;NonCap;E03;286;690447,840;1
+Nord Ovest;Liguria;SV;cap;E04;1;31018,000;0
+Nord Ovest;Liguria;SV;NonCap;E04;1;618,200;0
+Nord Ovest;Liguria;SV;cap;E05;0;0,000;0
+Nord Ovest;Liguria;SV;NonCap;E05;17;6599,760;0
+Nord Ovest;Liguria;SV;cap;E06;3;1081,050;0
+Nord Ovest;Liguria;SV;NonCap;E06;10;747,970;0
+Nord Ovest;Liguria;SV;cap;E07;13;78056,300;49
+Nord Ovest;Liguria;SV;NonCap;E07;77;278888,400;634
+Nord Ovest;Liguria;SV;cap;E08;3;20747,920;2
+Nord Ovest;Liguria;SV;NonCap;E08;3;11026,320;150
+Nord Ovest;Liguria;SV;cap;E09;21;401768,800;0
+Nord Ovest;Liguria;SV;NonCap;E09;156;444110,960;0
+Sud;Puglia;TA;NonCap;E01;46;937069,270;0
+Sud;Puglia;TA;cap;E01;26;256745,060;0
+Sud;Puglia;TA;NonCap;E02;0;0,000;0
+Sud;Puglia;TA;cap;E02;0;0,000;0
+Sud;Puglia;TA;NonCap;E03;404;1156694,810;0
+Sud;Puglia;TA;cap;E03;284;710511,030;0
+Sud;Puglia;TA;NonCap;E04;2;21055,430;0
+Sud;Puglia;TA;cap;E04;1;14430,320;0
+Sud;Puglia;TA;NonCap;E05;2;789,220;0
+Sud;Puglia;TA;cap;E05;3;2850,000;0
+Sud;Puglia;TA;NonCap;E06;11;8143,560;0
+Sud;Puglia;TA;cap;E06;1;6469,470;0
+Sud;Puglia;TA;NonCap;E07;123;448965,240;168
+Sud;Puglia;TA;cap;E07;83;271342,640;8
+Sud;Puglia;TA;NonCap;E08;1;7669,080;1
+Sud;Puglia;TA;cap;E08;0;0,000;0
+Sud;Puglia;TA;NonCap;E09;133;983977,430;0
+Sud;Puglia;TA;cap;E09;26;344353,500;0
+Sud;Abruzzo;TE;cap;E01;4;9385,500;0
+Sud;Abruzzo;TE;NonCap;E01;33;103428,380;1
+Sud;Abruzzo;TE;cap;E02;0;0,000;0
+Sud;Abruzzo;TE;NonCap;E02;0;0,000;0
+Sud;Abruzzo;TE;cap;E03;74;209158,770;0
+Sud;Abruzzo;TE;NonCap;E03;436;1130090,530;4
+Sud;Abruzzo;TE;cap;E04;1;8031,000;0
+Sud;Abruzzo;TE;NonCap;E04;1;356,360;0
+Sud;Abruzzo;TE;cap;E05;0;0,000;0
+Sud;Abruzzo;TE;NonCap;E05;1;1630,500;0
+Sud;Abruzzo;TE;cap;E06;0;0,000;0
+Sud;Abruzzo;TE;NonCap;E06;4;936,310;3
+Sud;Abruzzo;TE;cap;E07;18;152003,900;67
+Sud;Abruzzo;TE;NonCap;E07;98;504127,400;509
+Sud;Abruzzo;TE;cap;E08;0;0,000;0
+Sud;Abruzzo;TE;NonCap;E08;4;6324,940;5
+Sud;Abruzzo;TE;cap;E09;9;49178,630;1
+Sud;Abruzzo;TE;NonCap;E09;88;162361,670;15
+Nord Est;Trentino-Alto Adige;TN;NonCap;E01;102;986087,050;12
+Nord Est;Trentino-Alto Adige;TN;cap;E01;20;563441,930;3
+Nord Est;Trentino-Alto Adige;TN;NonCap;E02;0;0,000;0
+Nord Est;Trentino-Alto Adige;TN;cap;E02;0;0,000;0
+Nord Est;Trentino-Alto Adige;TN;NonCap;E03;458;2119797,000;2
+Nord Est;Trentino-Alto Adige;TN;cap;E03;45;1021933,900;4
+Nord Est;Trentino-Alto Adige;TN;NonCap;E04;15;22354,980;0
+Nord Est;Trentino-Alto Adige;TN;cap;E04;2;22889,940;0
+Nord Est;Trentino-Alto Adige;TN;NonCap;E05;0;0,000;1
+Nord Est;Trentino-Alto Adige;TN;cap;E05;2;15627,530;0
+Nord Est;Trentino-Alto Adige;TN;NonCap;E06;2;16,520;11
+Nord Est;Trentino-Alto Adige;TN;cap;E06;0;0,000;3
+Nord Est;Trentino-Alto Adige;TN;NonCap;E07;251;326828,820;1018
+Nord Est;Trentino-Alto Adige;TN;cap;E07;23;67147,220;75
+Nord Est;Trentino-Alto Adige;TN;NonCap;E08;96;195693,110;188
+Nord Est;Trentino-Alto Adige;TN;cap;E08;1;52073,800;9
+Nord Est;Trentino-Alto Adige;TN;NonCap;E09;594;1741087,630;20
+Nord Est;Trentino-Alto Adige;TN;cap;E09;96;662981,970;3
+Nord Ovest;Piemonte;TO;NonCap;E01;292;3689332,140;5
+Nord Ovest;Piemonte;TO;cap;E01;73;4112773,360;1
+Nord Ovest;Piemonte;TO;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;TO;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;TO;NonCap;E03;1019;3307678,880;72
+Nord Ovest;Piemonte;TO;cap;E03;417;3130496,980;14
+Nord Ovest;Piemonte;TO;NonCap;E04;38;59310,820;9
+Nord Ovest;Piemonte;TO;cap;E04;7;346635,620;0
+Nord Ovest;Piemonte;TO;NonCap;E05;8;160089,970;5
+Nord Ovest;Piemonte;TO;cap;E05;2;4602,150;0
+Nord Ovest;Piemonte;TO;NonCap;E06;16;30690,990;57
+Nord Ovest;Piemonte;TO;cap;E06;0;0,000;1
+Nord Ovest;Piemonte;TO;NonCap;E07;218;1144610,470;2302
+Nord Ovest;Piemonte;TO;cap;E07;100;882702,530;172
+Nord Ovest;Piemonte;TO;NonCap;E08;103;275705,090;238
+Nord Ovest;Piemonte;TO;cap;E08;21;156132,000;2
+Nord Ovest;Piemonte;TO;NonCap;E09;1048;5821154,600;139
+Nord Ovest;Piemonte;TO;cap;E09;170;6841820,920;7
+Isole;Sicilia;TP;NonCap;E01;41;647728,660;0
+Isole;Sicilia;TP;cap;E01;9;171206,550;0
+Isole;Sicilia;TP;NonCap;E02;2;5081,940;0
+Isole;Sicilia;TP;cap;E02;0;0,000;0
+Isole;Sicilia;TP;NonCap;E03;241;2740469,200;0
+Isole;Sicilia;TP;cap;E03;48;444402,970;0
+Isole;Sicilia;TP;NonCap;E04;7;5011,360;0
+Isole;Sicilia;TP;cap;E04;2;11211,660;0
+Isole;Sicilia;TP;NonCap;E05;3;17594,000;0
+Isole;Sicilia;TP;cap;E05;1;1000,000;0
+Isole;Sicilia;TP;NonCap;E06;21;11475,150;0
+Isole;Sicilia;TP;cap;E06;4;590,510;0
+Isole;Sicilia;TP;NonCap;E07;92;641199,840;253
+Isole;Sicilia;TP;cap;E07;11;66315,000;35
+Isole;Sicilia;TP;NonCap;E08;8;147148,360;14
+Isole;Sicilia;TP;cap;E08;0;0,000;2
+Isole;Sicilia;TP;NonCap;E09;193;1188539,280;0
+Isole;Sicilia;TP;cap;E09;21;398055,050;0
+Centro;Umbria;TR;cap;E01;8;87262,610;0
+Centro;Umbria;TR;NonCap;E01;22;265019,730;0
+Centro;Umbria;TR;cap;E02;0;0,000;0
+Centro;Umbria;TR;NonCap;E02;0;0,000;0
+Centro;Umbria;TR;cap;E03;60;198004,450;0
+Centro;Umbria;TR;NonCap;E03;171;319373,550;0
+Centro;Umbria;TR;cap;E04;0;0,000;0
+Centro;Umbria;TR;NonCap;E04;3;4004,000;0
+Centro;Umbria;TR;cap;E05;0;0,000;0
+Centro;Umbria;TR;NonCap;E05;5;4538,500;0
+Centro;Umbria;TR;cap;E06;6;1428,000;0
+Centro;Umbria;TR;NonCap;E06;21;33327,500;0
+Centro;Umbria;TR;cap;E07;24;122265,800;95
+Centro;Umbria;TR;NonCap;E07;77;247041,500;454
+Centro;Umbria;TR;cap;E08;0;0,000;3
+Centro;Umbria;TR;NonCap;E08;5;16379,460;3
+Centro;Umbria;TR;cap;E09;49;60629,730;0
+Centro;Umbria;TR;NonCap;E09;271;193987,100;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E01;112;2407001,670;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E01;22;386702,500;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E03;124;476280,130;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E03;47;133262,230;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E04;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E04;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E05;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E05;1;7409,000;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E06;4;1297,000;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E06;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;TS;cap;E07;20;108827,440;44
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E07;3;15362,410;34
+Nord Est;Friuli- Venezia Giulia;TS;cap;E08;2;32102,960;13
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E08;5;2367,110;9
+Nord Est;Friuli- Venezia Giulia;TS;cap;E09;26;112787,740;0
+Nord Est;Friuli- Venezia Giulia;TS;NonCap;E09;22;15175,840;0
+Nord Est;Veneto;TV;NonCap;E01;92;423867,440;0
+Nord Est;Veneto;TV;cap;E01;17;472130,200;0
+Nord Est;Veneto;TV;NonCap;E02;0;0,000;0
+Nord Est;Veneto;TV;cap;E02;0;0,000;0
+Nord Est;Veneto;TV;NonCap;E03;450;2418540,500;0
+Nord Est;Veneto;TV;cap;E03;47;253741,370;0
+Nord Est;Veneto;TV;NonCap;E04;6;27344,870;0
+Nord Est;Veneto;TV;cap;E04;1;218000,000;0
+Nord Est;Veneto;TV;NonCap;E05;7;66043,200;0
+Nord Est;Veneto;TV;cap;E05;0;0,000;0
+Nord Est;Veneto;TV;NonCap;E06;5;9178,350;0
+Nord Est;Veneto;TV;cap;E06;1;7938,000;0
+Nord Est;Veneto;TV;NonCap;E07;74;319884,000;772
+Nord Est;Veneto;TV;cap;E07;12;204366,030;56
+Nord Est;Veneto;TV;NonCap;E08;21;74097,680;174
+Nord Est;Veneto;TV;cap;E08;2;13543,850;5
+Nord Est;Veneto;TV;NonCap;E09;410;1884535,840;0
+Nord Est;Veneto;TV;cap;E09;26;317354,920;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E01;148;1720557,470;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E01;19;493523,560;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E02;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E03;574;1336884,570;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E03;72;751200,550;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E04;2;2163,950;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E04;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E05;6;72456,850;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E05;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E06;4;3657,410;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E06;2;1614,450;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E07;70;55158,390;973
+Nord Est;Friuli- Venezia Giulia;UD;cap;E07;7;28065,580;50
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E08;21;64648,340;1
+Nord Est;Friuli- Venezia Giulia;UD;cap;E08;0;0,000;0
+Nord Est;Friuli- Venezia Giulia;UD;NonCap;E09;649;1304160,220;0
+Nord Est;Friuli- Venezia Giulia;UD;cap;E09;27;481752,240;0
+Nord Ovest;Lombardia;VA;NonCap;E01;228;54447048,640;0
+Nord Ovest;Lombardia;VA;cap;E01;11;96569,660;0
+Nord Ovest;Lombardia;VA;NonCap;E02;0;0,000;0
+Nord Ovest;Lombardia;VA;cap;E02;0;0,000;0
+Nord Ovest;Lombardia;VA;NonCap;E03;472;2220015,030;0
+Nord Ovest;Lombardia;VA;cap;E03;58;201270,290;0
+Nord Ovest;Lombardia;VA;NonCap;E04;4;27240,430;0
+Nord Ovest;Lombardia;VA;cap;E04;0;0,000;0
+Nord Ovest;Lombardia;VA;NonCap;E05;0;0,000;0
+Nord Ovest;Lombardia;VA;cap;E05;0;0,000;0
+Nord Ovest;Lombardia;VA;NonCap;E06;3;1390,000;0
+Nord Ovest;Lombardia;VA;cap;E06;1;1,000;0
+Nord Ovest;Lombardia;VA;NonCap;E07;81;484436,010;806
+Nord Ovest;Lombardia;VA;cap;E07;5;18217,460;77
+Nord Ovest;Lombardia;VA;NonCap;E08;14;53958,340;293
+Nord Ovest;Lombardia;VA;cap;E08;2;12702,060;15
+Nord Ovest;Lombardia;VA;NonCap;E09;671;3004585,590;1
+Nord Ovest;Lombardia;VA;cap;E09;52;230247,030;0
+Nord Ovest;Piemonte;VB;NonCap;E01;57;927334,750;0
+Nord Ovest;Piemonte;VB;cap;E01;9;51829,300;0
+Nord Ovest;Piemonte;VB;NonCap;E02;0;0,000;0
+Nord Ovest;Piemonte;VB;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;VB;NonCap;E03;131;269696,240;0
+Nord Ovest;Piemonte;VB;cap;E03;26;61206,780;0
+Nord Ovest;Piemonte;VB;NonCap;E04;3;4477,070;0
+Nord Ovest;Piemonte;VB;cap;E04;0;0,000;0
+Nord Ovest;Piemonte;VB;NonCap;E05;3;2306,880;0
+Nord Ovest;Piemonte;VB;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;VB;NonCap;E06;2;3692,000;0
+Nord Ovest;Piemonte;VB;cap;E06;0;0,000;0
+Nord Ovest;Piemonte;VB;NonCap;E07;29;130766,280;608
+Nord Ovest;Piemonte;VB;cap;E07;4;82537,370;35
+Nord Ovest;Piemonte;VB;NonCap;E08;8;6821,160;0
+Nord Ovest;Piemonte;VB;cap;E08;0;0,000;0
+Nord Ovest;Piemonte;VB;NonCap;E09;378;274743,240;1
+Nord Ovest;Piemonte;VB;cap;E09;14;27211,810;0
+Nord Ovest;Piemonte;VC;NonCap;E01;56;1240393,640;0
+Nord Ovest;Piemonte;VC;cap;E01;6;64574,230;0
+Nord Ovest;Piemonte;VC;NonCap;E02;1;30,990;0
+Nord Ovest;Piemonte;VC;cap;E02;0;0,000;0
+Nord Ovest;Piemonte;VC;NonCap;E03;258;595418,460;0
+Nord Ovest;Piemonte;VC;cap;E03;43;114769,900;0
+Nord Ovest;Piemonte;VC;NonCap;E04;2;29830,830;0
+Nord Ovest;Piemonte;VC;cap;E04;1;5203,300;0
+Nord Ovest;Piemonte;VC;NonCap;E05;0;0,000;0
+Nord Ovest;Piemonte;VC;cap;E05;0;0,000;0
+Nord Ovest;Piemonte;VC;NonCap;E06;2;2,000;1
+Nord Ovest;Piemonte;VC;cap;E06;2;2,000;0
+Nord Ovest;Piemonte;VC;NonCap;E07;48;81123,300;765
+Nord Ovest;Piemonte;VC;cap;E07;11;29784,560;43
+Nord Ovest;Piemonte;VC;NonCap;E08;2;1873,060;2
+Nord Ovest;Piemonte;VC;cap;E08;0;0,000;0
+Nord Ovest;Piemonte;VC;NonCap;E09;418;677299,840;0
+Nord Ovest;Piemonte;VC;cap;E09;35;112487,320;0
+Nord Est;Veneto;VE;NonCap;E01;73;322413,840;0
+Nord Est;Veneto;VE;cap;E01;248;29486793,130;0
+Nord Est;Veneto;VE;NonCap;E02;0;0,000;0
+Nord Est;Veneto;VE;cap;E02;0;0,000;0
+Nord Est;Veneto;VE;NonCap;E03;331;1595751,000;0
+Nord Est;Veneto;VE;cap;E03;186;635108,860;0
+Nord Est;Veneto;VE;NonCap;E04;2;12300,000;0
+Nord Est;Veneto;VE;cap;E04;0;0,000;0
+Nord Est;Veneto;VE;NonCap;E05;18;24971,000;0
+Nord Est;Veneto;VE;cap;E05;42;160967,000;0
+Nord Est;Veneto;VE;NonCap;E06;8;16533,000;0
+Nord Est;Veneto;VE;cap;E06;16;22084,000;1
+Nord Est;Veneto;VE;NonCap;E07;102;457200,910;238
+Nord Est;Veneto;VE;cap;E07;36;216622,210;163
+Nord Est;Veneto;VE;NonCap;E08;26;124417,060;57
+Nord Est;Veneto;VE;cap;E08;1;9336,000;2
+Nord Est;Veneto;VE;NonCap;E09;237;9070617,250;0
+Nord Est;Veneto;VE;cap;E09;138;30331548,760;0
+Nord Est;Veneto;VI;NonCap;E01;90;622565,100;0
+Nord Est;Veneto;VI;cap;E01;8;227889,520;0
+Nord Est;Veneto;VI;NonCap;E02;0;0,000;0
+Nord Est;Veneto;VI;cap;E02;0;0,000;0
+Nord Est;Veneto;VI;NonCap;E03;472;1845272,810;0
+Nord Est;Veneto;VI;cap;E03;82;452123,670;0
+Nord Est;Veneto;VI;NonCap;E04;4;46301,700;0
+Nord Est;Veneto;VI;cap;E04;3;91089,950;0
+Nord Est;Veneto;VI;NonCap;E05;3;5326,090;0
+Nord Est;Veneto;VI;cap;E05;0;0,000;0
+Nord Est;Veneto;VI;NonCap;E06;6;3258,680;0
+Nord Est;Veneto;VI;cap;E06;1;1,000;0
+Nord Est;Veneto;VI;NonCap;E07;125;285514,640;651
+Nord Est;Veneto;VI;cap;E07;16;86986,900;61
+Nord Est;Veneto;VI;NonCap;E08;6;132299,000;8
+Nord Est;Veneto;VI;cap;E08;1;342,000;8
+Nord Est;Veneto;VI;NonCap;E09;316;798578,680;0
+Nord Est;Veneto;VI;cap;E09;39;535419,980;0
+Nord Est;Veneto;VR;NonCap;E01;93;1086761,910;0
+Nord Est;Veneto;VR;cap;E01;25;1133363,340;0
+Nord Est;Veneto;VR;NonCap;E02;1;1549,370;0
+Nord Est;Veneto;VR;cap;E02;1;103,290;0
+Nord Est;Veneto;VR;NonCap;E03;485;1403840,510;0
+Nord Est;Veneto;VR;cap;E03;144;583254,550;0
+Nord Est;Veneto;VR;NonCap;E04;13;132791,300;0
+Nord Est;Veneto;VR;cap;E04;9;1390456,240;0
+Nord Est;Veneto;VR;NonCap;E05;15;114794,990;0
+Nord Est;Veneto;VR;cap;E05;14;201589,500;0
+Nord Est;Veneto;VR;NonCap;E06;12;1462,320;0
+Nord Est;Veneto;VR;cap;E06;1;10,000;0
+Nord Est;Veneto;VR;NonCap;E07;120;393289,480;528
+Nord Est;Veneto;VR;cap;E07;26;298550,900;114
+Nord Est;Veneto;VR;NonCap;E08;24;61328,750;83
+Nord Est;Veneto;VR;cap;E08;0;0,000;13
+Nord Est;Veneto;VR;NonCap;E09;255;839237,000;0
+Nord Est;Veneto;VR;cap;E09;57;167859,910;0
+Centro;Lazio;VT;NonCap;E01;70;698250,640;1
+Centro;Lazio;VT;cap;E01;7;38171,550;0
+Centro;Lazio;VT;NonCap;E02;1;100,000;0
+Centro;Lazio;VT;cap;E02;0;0,000;0
+Centro;Lazio;VT;NonCap;E03;281;629679,730;1
+Centro;Lazio;VT;cap;E03;64;192813,230;0
+Centro;Lazio;VT;NonCap;E04;0;0,000;0
+Centro;Lazio;VT;cap;E04;0;0,000;0
+Centro;Lazio;VT;NonCap;E05;1;491,670;0
+Centro;Lazio;VT;cap;E05;0;0,000;0
+Centro;Lazio;VT;NonCap;E06;17;2446,000;0
+Centro;Lazio;VT;cap;E06;3;360,000;0
+Centro;Lazio;VT;NonCap;E07;51;76447,610;376
+Centro;Lazio;VT;cap;E07;6;67951,900;62
+Centro;Lazio;VT;NonCap;E08;3;4135,700;1
+Centro;Lazio;VT;cap;E08;0;0,000;0
+Centro;Lazio;VT;NonCap;E09;179;211474,450;6
+Centro;Lazio;VT;cap;E09;32;24571,370;2
+Sud;Calabria;VV;NonCap;E01;20;68650,850;0
+Sud;Calabria;VV;cap;E01;7;60147,810;0
+Sud;Calabria;VV;NonCap;E02;0;0,000;0
+Sud;Calabria;VV;cap;E02;1;30,990;0
+Sud;Calabria;VV;NonCap;E03;98;241529,510;0
+Sud;Calabria;VV;cap;E03;24;60722,540;0
+Sud;Calabria;VV;NonCap;E04;2;1033,080;0
+Sud;Calabria;VV;cap;E04;0;0,000;0
+Sud;Calabria;VV;NonCap;E05;0;0,000;0
+Sud;Calabria;VV;cap;E05;0;0,000;1
+Sud;Calabria;VV;NonCap;E06;3;4867,720;1
+Sud;Calabria;VV;cap;E06;0;0,000;0
+Sud;Calabria;VV;NonCap;E07;83;488246,340;218
+Sud;Calabria;VV;cap;E07;12;43161,470;24
+Sud;Calabria;VV;NonCap;E08;4;312,000;1
+Sud;Calabria;VV;cap;E08;0;0,000;0
+Sud;Calabria;VV;NonCap;E09;96;153257,870;0
+Sud;Calabria;VV;cap;E09;5;10188,260;0

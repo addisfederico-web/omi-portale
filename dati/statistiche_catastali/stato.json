@@ -112,5 +112,11 @@
   "sha256": "addf156210e8e9790978ef9b0dbab87c2174ea33976c01f64da03911ab444d4b",
   "csv": 94,
   "aggiornato": "2026-12-06"
+ },
+ "2025": {
+  "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/tabelle2025",
+  "sha256": "f10f9a14688bbab1ce9824bd3be04188031d4bf18309f4b9b4a94f7d047fe187",
+  "csv": 7,
+  "aggiornato": "2026-12-06"
  }
 }
