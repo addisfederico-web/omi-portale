@@ -23,7 +23,9 @@ Uscita
 ------
 dati/quotazioni/OMI_AAAAS.csv.gz   una riga per zona/destinazione/tipologia/stato
 dati/zone_omi.csv                  zone attuali (codice, fascia, descrizione) per comune
-dati/perimetri/<SIGLA>.geojson     perimetri delle zone (ultimo semestre disponibile)
+dati/perimetri/<SIGLA>.geojson.gz  perimetri delle zone per provincia (gzip). Se in dati/perimetri/fornitura.json
+                                   c'è un semestre caricato dalla fornitura ufficiale dell'Agenzia, per quel
+                                   semestre non si interroga il servizio (che spesso risponde con errore 500).
 dati/stato.json                    semestri completati, perimetri, data aggiornamento
 """
 from __future__ import annotations
@@ -221,7 +223,7 @@ def kml_in_geojson(kml: str) -> list[dict]:
                     c = re.search(r"<coordinates>(.*?)</coordinates>", b, re.S)
                     if c:
                         pts = [x.split(",") for x in c.group(1).split()]
-                        anelli.append([[round(float(x[0]), 6), round(float(x[1]), 6)] for x in pts if len(x) >= 2])
+                        anelli.append([[round(float(x[0]), 5), round(float(x[1]), 5)] for x in pts if len(x) >= 2])
             if anelli:
                 poligoni.append(anelli)
         if not poligoni:
@@ -236,6 +238,10 @@ def kml_in_geojson(kml: str) -> list[dict]:
 
 
 def aggiorna_perimetri(sem: str, province: list[str], stato: dict) -> None:
+    fornitura = DATI / "perimetri" / "fornitura.json"
+    if fornitura.exists() and json.loads(fornitura.read_text(encoding="utf-8")).get("semestre", "") >= sem:
+        stato["perimetri"] = {"semestre": sem, "completi": True, "fonte": "fornitura ufficiale"}
+        return
     info = stato.setdefault("perimetri", {})
     if info.get("semestre") == sem and info.get("completi"):
         return
@@ -262,10 +268,11 @@ def aggiorna_perimetri(sem: str, province: list[str], stato: dict) -> None:
                 for m in zz.namelist():
                     if m.lower().endswith(".kml"):
                         feats += kml_in_geojson(zz.read(m).decode("utf-8", "replace"))
-        out = DATI / "perimetri" / f"{sigla}.geojson"
+        out = DATI / "perimetri" / f"{sigla}.geojson.gz"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps({"type": "FeatureCollection", "semestre": sem, "features": feats},
-                                  ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        with gzip.open(out, "wt", encoding="utf-8", compresslevel=9) as g:
+            json.dump({"type": "FeatureCollection", "semestre": sem, "features": feats}, g,
+                      ensure_ascii=False, separators=(",", ":"))
         fatte.add(sigla)
     stato["perimetri"] = {"semestre": sem, "province": sorted(fatte), "completi": len(fatte) == len(province)}
     print(f"perimetri {sem}: {len(fatte)}/{len(province)} province", flush=True)

@@ -8,7 +8,7 @@ Quotazioni immobiliari dell'Osservatorio del Mercato Immobiliare (OMI) dell'Agen
 |---|---|
 | `dati/quotazioni/OMI_AAAAS.csv.gz` | Un file per semestre (es. `OMI_20261` = 1° semestre 2026), compresso gzip |
 | `dati/zone_omi.csv` | Zone OMI attuali: codice Istat, codice catastale, comune, provincia, zona, fascia, descrizione |
-| `dati/perimetri/<SIGLA>.geojson` | Perimetri delle zone OMI per provincia (WGS84), quando il servizio dell'Agenzia li fornisce |
+| `dati/perimetri/<SIGLA>.geojson.gz` | Perimetri delle zone OMI per provincia (WGS84, gzip). Proprietà: `codice_catastale`, `zona` (si collegano alle quotazioni). `fornitura.json` indica il semestre della fornitura ufficiale caricata |
 | `dati/stato.json` | Semestri completati, ultimo semestre pubblicato, stato dei perimetri |
 | `lavoro/` | Avanzamento del semestre in raccolta (sparisce quando il semestre è completo) |
 
