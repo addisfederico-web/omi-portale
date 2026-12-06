@@ -61,6 +61,17 @@ def zip_tabelle() -> dict[int, str]:
     return trovati
 
 
+def file_excel(contenuto: bytes, profondita: int = 0):
+    """File Excel contenuti nello zip, anche dentro zip annidati."""
+    z = zipfile.ZipFile(io.BytesIO(contenuto))
+    for n in z.namelist():
+        b = z.read(n)
+        if n.lower().endswith((".xls", ".xlsx", ".xlsm")):
+            yield n, b
+        elif n.lower().endswith(".zip") and profondita < 3:
+            yield from file_excel(b, profondita + 1)
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     stato_p = OUT / "stato.json"
@@ -77,12 +88,8 @@ def main() -> int:
             continue
         cartella = OUT / str(anno)
         cartella.mkdir(parents=True, exist_ok=True)
-        z = zipfile.ZipFile(io.BytesIO(r.content))
         scritti = 0
-        for n in z.namelist():
-            if not n.lower().endswith((".xls", ".xlsx")):
-                continue
-            b = z.read(n)
+        for n, b in file_excel(r.content):
             try:
                 motore = "xlrd" if b[:4] == b"\xd0\xcf\x11\xe0" else "openpyxl"
                 fogli = pd.read_excel(io.BytesIO(b), sheet_name=None, header=None, dtype=str, engine=motore)
@@ -99,6 +106,9 @@ def main() -> int:
                 with f.open("w", newline="", encoding="utf-8") as fh:
                     csv.writer(fh).writerows(righe)
                 scritti += 1
+        if not scritti:
+            print(f"{anno}: nessuna tabella Excel nello zip ({zipfile.ZipFile(io.BytesIO(r.content)).namelist()[:15]})")
+            continue
         stato[str(anno)] = {"url": url, "sha256": imp, "csv": scritti, "aggiornato": str(date.today())}
         print(f"{anno}: {scritti} tabelle")
         stato_p.write_text(json.dumps(stato, indent=1))
