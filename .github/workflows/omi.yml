@@ -34,7 +34,7 @@ jobs:
       - name: Scarica ed elabora
         env:
           MINUTI_MASSIMI: "320"
-        run: python aggiorna_omi.py
+        run: python aggiorna_omi.py && python indicatori_omi.py
 
       - name: Salva i dati
         if: always()

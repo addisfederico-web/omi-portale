@@ -27,3 +27,14 @@ Valori di compravendita in €/m², di locazione in €/m² al mese. Superficie:
 - I perimetri del semestre della fornitura (`dati/perimetri/fornitura.json`) non vengono richiesti al servizio.
 
 Fonte: Agenzia delle Entrate - OMI, licenza CC-BY 4.0. Le quotazioni OMI sono indicazioni di larga massima e non sostituiscono una stima puntuale.
+
+## Indicatori per l'investimento
+
+Calcolati a ogni aggiornamento da `indicatori_omi.py` a partire dalle quotazioni:
+
+| File | Contenuto |
+|---|---|
+| `dati/indicatori/rendimenti_zone.csv.gz` | Per semestre, zona, tipologia e stato: prezzo medio €/m², canone medio €/m² al mese, **rendimento lordo annuo %** (canone × 12 / prezzo), variazione % annua di prezzo e canone |
+| `dati/indicatori/rendimenti_comuni.csv` | Per semestre e comune (abitazioni in stato normale): mediana, minimo e massimo tra le zone di prezzo e rendimento, canone mediano, numero di zone |
+
+Il rendimento è lordo: non considera imposte, spese condominiali, manutenzione e periodi sfitti. Usa i valori centrali degli intervalli OMI.
