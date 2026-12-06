@@ -64,7 +64,8 @@ STATO = DATI / "stato.json"
 COLONNE = ["semestre", "codice_istat", "codice_catastale", "comune", "sigla_provincia", "zona",
            "link_zona", "fascia", "descrizione_zona", "destinazione", "tipologia", "stato_conservativo",
            "compravendita_min", "compravendita_max", "superficie_compravendita",
-           "locazione_min", "locazione_max", "superficie_locazione"]
+           "locazione_min", "locazione_max", "superficie_locazione",
+           "codice_tipologia", "stato_prevalente", "microzona"]  # ultime tre: solo dalle forniture ufficiali
 
 _loc = threading.local()
 _fallimenti = [0]
@@ -183,7 +184,7 @@ def lavora_semestre(sem: str, destinazioni: str, comuni: list[dict], zone: dict,
                 for v in parse_tabella(h):
                     righe.append([sem, istat.get(c["codcom"], ""), c["codcom"], c["nome"], c["prov"], z["ZONA"],
                                   z["LINK_ZONA"], z.get("FASCIA", ""), z.get("DIZIONE", "").strip(),
-                                  NOME_DEST[d]] + v)
+                                  NOME_DEST[d]] + v + ["", "", ""])
         with _lock:
             w.writerows(righe)
             fw.write(c["codcom"] + "\n")
@@ -288,7 +289,13 @@ def main() -> int:
         print("ERRORE: elenco semestri non disponibile")
         return 1
     ultimo = semestri[0]
-    da_fare = [s for s in semestri if s not in stato["semestri_completi"]]
+    # semestri già presenti (raccolti o importati dalle forniture ufficiali): non si riscaricano.
+    # Lo storico arriva dalle forniture (importa_forniture.py); qui si raccolgono solo i semestri
+    # più recenti dell'ultimo file presente.
+    presenti = {p.name[4:9] for p in (DATI / "quotazioni").glob("OMI_*.csv.gz")} if (DATI / "quotazioni").exists() else set()
+    stato["semestri_completi"] = sorted(set(stato["semestri_completi"]) | presenti, reverse=True)
+    soglia = max(presenti) if presenti else ""
+    da_fare = [s for s in semestri if s not in stato["semestri_completi"] and s > soglia]
     print(f"semestri pubblicati: {semestri[-1]}..{ultimo} | da completare: {da_fare}", flush=True)
 
     # Se è uscito un semestre nuovo, il precedente "ultimo" ha tutte le destinazioni: va bene così.
