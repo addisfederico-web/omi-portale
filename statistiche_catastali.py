@@ -61,12 +61,20 @@ def zip_tabelle() -> dict[int, str]:
     return trovati
 
 
+def _ok(b: bytes, enc: str) -> bool:
+    try:
+        b.decode(enc)
+        return True
+    except UnicodeDecodeError:
+        return False
+
+
 def file_excel(contenuto: bytes, profondita: int = 0):
     """File Excel contenuti nello zip, anche dentro zip annidati."""
     z = zipfile.ZipFile(io.BytesIO(contenuto))
     for n in z.namelist():
         b = z.read(n)
-        if n.lower().endswith((".xls", ".xlsx", ".xlsm")):
+        if n.lower().endswith((".xls", ".xlsx", ".xlsm", ".csv")):
             yield n, b
         elif n.lower().endswith(".zip") and profondita < 3:
             yield from file_excel(b, profondita + 1)
@@ -90,6 +98,11 @@ def main() -> int:
         cartella.mkdir(parents=True, exist_ok=True)
         scritti = 0
         for n, b in file_excel(r.content):
+            if n.lower().endswith(".csv"):  # dal 2025 le tabelle sono già in CSV
+                t = next((b.decode(e) for e in ("utf-8-sig", "cp1252") if _ok(b, e)), b.decode("latin-1"))
+                (cartella / f"{nome(Path(n).stem)}.csv").write_text(t.replace("\r\n", "\n"), encoding="utf-8")
+                scritti += 1
+                continue
             try:
                 motore = "xlrd" if b[:4] == b"\xd0\xcf\x11\xe0" else "openpyxl"
                 fogli = pd.read_excel(io.BytesIO(b), sheet_name=None, header=None, dtype=str, engine=motore)
