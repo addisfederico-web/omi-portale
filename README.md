@@ -1,4 +1,4 @@
-# omi-portale-immobiliare
+# omi-portale
 
 Quotazioni immobiliari e volumi di compravendita (NTN) dell'Osservatorio del Mercato Immobiliare (OMI) dell'Agenzia delle Entrate, per zona OMI e per comune: quotazioni semestrali dal 2009, NTN annuali dal 2011.
 
