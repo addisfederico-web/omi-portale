@@ -1,0 +1,54 @@
+name: Aggiorna comuni ad alta tensione abitativa
+
+# Il 15 di ogni mese: elenco dei comuni ad alta tensione abitativa (canone concordato con cedolare al 10%), collegato ai codici Istat attuali
+on:
+  schedule:
+    - cron: "37 4 15 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: locazioni
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installa strumenti
+        run: sudo apt-get update && sudo apt-get install -y catdoc poppler-utils
+
+      - name: Installa dipendenze Python
+        run: pip install -r requirements.txt
+
+      - name: Scarica ed elabora
+        run: python locazioni.py
+
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -m "Aggiornamento dati $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1
