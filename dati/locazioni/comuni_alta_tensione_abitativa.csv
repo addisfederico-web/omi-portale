@@ -208,7 +208,7 @@ codice_istat,comune,sigla_provincia,regione,nome_nell_elenco,nota
 041036,Montelabbate,PU,Marche,Montelabbate,
 041044,Pesaro,PU,Marche,Pesaro,
 041067,Urbino,PU,Marche,Urbino,
-041068,Vallefoglia,PU,Marche,Colbordolo + Sant'Angelo in Lizzola,fuso con Sant'Angelo in Lizzola in Vallefoglia (2014); fuso con Colbordolo in Vallefoglia (2014)
+041068,Vallefoglia,PU,Marche,Colbordolo + Sant'Angelo in Lizzola,Colbordolo e Sant'Angelo in Lizzola fusi in Vallefoglia (2014)
 042002,Ancona,AN,Marche,Ancona,
 042017,Fabriano,AN,Marche,Fabriano,
 042045,Senigallia,AN,Marche,Senigallia,
@@ -573,7 +573,7 @@ codice_istat,comune,sigla_provincia,regione,nome_nell_elenco,nota
 078081,Montalto Uffugo,CS,Calabria,Montalto Uffugo,
 078102,Rende,CS,Calabria,Rende,
 078119,San Giovanni in Fiore,CS,Calabria,San Giovanni in Fiore,
-078157,Corigliano-Rossano,CS,Calabria,Corigliano Calabro + Rossano,fuso con Rossano in Corigliano-Rossano (2018); fuso con Corigliano Calabro in Corigliano-Rossano (2018)
+078157,Corigliano-Rossano,CS,Calabria,Corigliano Calabro + Rossano,Corigliano Calabro e Rossano fusi in Corigliano-Rossano (2018)
 079023,Catanzaro,CZ,Calabria,Catanzaro,
 079160,Lamezia Terme,CZ,Calabria,Lamezia Terme,
 080038,Gioia Tauro,RC,Calabria,Gioia Tauro,
