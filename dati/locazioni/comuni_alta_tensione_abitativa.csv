@@ -307,6 +307,8 @@ codice_istat,comune,sigla_provincia,regione,nome_nell_elenco,nota
 058064,Monte Porzio Catone,RM,Lazio,Monte Porzio Catone,
 058065,Monterotondo,RM,Lazio,Monterotondo,
 058072,Nettuno,RM,Lazio,Nettuno,
+058074,Palestrina,RM,Lazio,Palestrina,
+058075,Palombara Sabina,RM,Lazio,Palombara Sabina,
 058078,Poli,RM,Lazio,Poli,
 058079,Pomezia,RM,Lazio,Pomezia,
 058081,Riano,RM,Lazio,Riano,
@@ -615,6 +617,7 @@ codice_istat,comune,sigla_provincia,regione,nome_nell_elenco,nota
 083098,Torregrotta,ME,Sicilia,Torregrotta,
 083103,Valdina,ME,Sicilia,Valdina,
 083104,Venetico,ME,Sicilia,Venetico,
+083105,Villafranca Tirrena,ME,Sicilia,Villafranca Tirrena,
 083107,Acquedolci,ME,Sicilia,Acquedolci,
 084001,Agrigento,AG,Sicilia,Agrigento,
 084011,Canicattì,AG,Sicilia,Canicatti',
@@ -710,6 +713,3 @@ codice_istat,comune,sigla_provincia,regione,nome_nell_elenco,nota
 110009,Trani,BT,Puglia,Trani,
 111009,Carbonia,SU,Sardegna,Carbonia,
 111035,Iglesias,SU,Sardegna,Iglesias,
-,,,Lazio,Palestrina Palombara Sabina,comune non trovato tra quelli attuali
-,,,Sicilia,Tirrena,comune non trovato tra quelli attuali
-,,,Sicilia,Villafranca,comune non trovato tra quelli attuali
