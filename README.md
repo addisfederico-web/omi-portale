@@ -26,6 +26,19 @@ Valori di compravendita in €/m², di locazione in €/m² al mese. Superficie:
 Il workflow `omi.yml` controlla ogni giorno a marzo, aprile, settembre e ottobre (i mesi in cui l'Agenzia pubblica i semestri) e una volta a settimana negli altri mesi.
 - I perimetri del semestre della fornitura (`dati/perimetri/fornitura.json`) non vengono richiesti al servizio.
 
+## Comuni ad alta tensione abitativa (canone concordato)
+
+Elenco nazionale dei comuni ad alta tensione abitativa (delibera CIPE 13 novembre 2003 n. 87, G.U. n. 40 del 18 febbraio 2004, allegato A; è l'ultimo aggiornamento dell'elenco). In questi comuni chi affitta con contratto a canone concordato (legge 431/1998, art. 2 comma 3) paga la cedolare secca al 10% e ha le altre agevolazioni fiscali previste per proprietari e inquilini.
+
+| File | Contenuto |
+|---|---|
+| `dati/locazioni/comuni_alta_tensione_abitativa.csv` | `codice_istat, comune, sigla_provincia, regione, nome_nell_elenco, nota`: un comune attuale per riga, collegato ai codici Istat di oggi |
+| `dati/locazioni/stato.json` | Fonte usata, numero di comuni, data |
+
+I comuni dell'elenco poi fusi o rinominati sono collegati al comune attuale e lo spiega la colonna `nota` (es. Rossano e Corigliano Calabro → Corigliano-Rossano); `nome_nell_elenco` riporta il nome scritto nella delibera. Il testo viene dal documento del Ministero delle infrastrutture e dei trasporti; se il sito non risponde si usa la trascrizione della Regione Lazio. Il workflow `locazioni.yml` ricontrolla il 15 di ogni mese e riscrive il file solo se cambia.
+
+Gli accordi territoriali che fissano i canoni concordati comune per comune non hanno una banca dati nazionale (sono depositati presso i singoli comuni) e non sono compresi.
+
 Fonte: Agenzia delle Entrate - OMI, licenza CC-BY 4.0. Le quotazioni OMI sono indicazioni di larga massima e non sostituiscono una stima puntuale.
 
 ## Indicatori per l'investimento

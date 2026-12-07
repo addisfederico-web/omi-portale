@@ -50,11 +50,11 @@ REGIONI = {
 SUCCESSORI: dict[str, tuple[str, str]] = {
     "Virgilio": ("Borgo Virgilio", "fuso con Borgoforte in Borgo Virgilio (2014)"),
     "Ortonovo": ("Luni", "rinominato Luni (2017)"),
-    "Colbordolo": ("Vallefoglia", "fuso con Sant'Angelo in Lizzola in Vallefoglia (2014)"),
-    "Sant'Angelo in Lizzola": ("Vallefoglia", "fuso con Colbordolo in Vallefoglia (2014)"),
+    "Colbordolo": ("Vallefoglia", "Colbordolo e Sant'Angelo in Lizzola fusi in Vallefoglia (2014)"),
+    "Sant'Angelo in Lizzola": ("Vallefoglia", "Colbordolo e Sant'Angelo in Lizzola fusi in Vallefoglia (2014)"),
     "Capaccio": ("Capaccio Paestum", "rinominato Capaccio Paestum (2016)"),
-    "Corigliano Calabro": ("Corigliano-Rossano", "fuso con Rossano in Corigliano-Rossano (2018)"),
-    "Rossano": ("Corigliano-Rossano", "fuso con Corigliano Calabro in Corigliano-Rossano (2018)"),
+    "Corigliano Calabro": ("Corigliano-Rossano", "Corigliano Calabro e Rossano fusi in Corigliano-Rossano (2018)"),
+    "Rossano": ("Corigliano-Rossano", "Corigliano Calabro e Rossano fusi in Corigliano-Rossano (2018)"),
 }
 # nomi scritti in modo diverso nell'elenco (grafia dell'epoca o errori di trascrizione)
 VARIANTI = {
@@ -154,7 +154,7 @@ def main() -> int:
         t = testo_mit()
     except Exception as e:  # sito del Ministero non raggiungibile
         print(f"MIT: {e}")
-    fonte = "MIT"
+    fonte = "Ministero delle infrastrutture e dei trasporti, allegato A al decreto (" + MIT_PAGINA + ")"
     voci = elenco(t) if t else []
     if len(voci) < 500:
         print(f"MIT: {len(voci)} comuni letti, uso la trascrizione della Regione Lazio")
