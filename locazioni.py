@@ -123,6 +123,31 @@ def elenco(testo: str) -> list[tuple[str, str]]:
     return out
 
 
+def ricomponi(voci: list[tuple[str, str]], per_regione: dict) -> list[tuple[str, str]]:
+    """Nel documento del Ministero l'elenco è una tabella: a volte due comuni finiscono sulla
+    stessa riga ("Palestrina Palombara Sabina") o un nome va a capo ("Villafranca" / "Tirrena")."""
+    def noto(reg: str, n: str) -> bool:
+        return norm(n) in per_regione.get(REGIONI[reg], {}) or n in SUCCESSORI or n in VARIANTI
+    out, i = [], 0
+    while i < len(voci):
+        reg, n = voci[i]
+        if not noto(reg, n):
+            if i + 1 < len(voci) and voci[i + 1][0] == reg and noto(reg, f"{n} {voci[i + 1][1]}"):
+                out.append((reg, f"{n} {voci[i + 1][1]}"))
+                i += 2
+                continue
+            parole = n.split()
+            divisa = next(([" ".join(parole[:k]), " ".join(parole[k:])] for k in range(1, len(parole))
+                           if noto(reg, " ".join(parole[:k])) and noto(reg, " ".join(parole[k:]))), None)
+            if divisa:
+                out += [(reg, d) for d in divisa]
+                i += 1
+                continue
+        out.append((reg, n))
+        i += 1
+    return out
+
+
 def main() -> int:
     t = None
     try:
@@ -143,6 +168,7 @@ def main() -> int:
     for c in comuni:
         for n in {c["comune"], c["comune_completo"], *c["comune_completo"].split("/")}:
             per_regione.setdefault(c["regione"], {})[norm(n)] = c
+    voci = ricomponi(voci, per_regione)
     righe, non_trovati = [], []
     for reg_int, nome in voci:
         regione = REGIONI[reg_int]
